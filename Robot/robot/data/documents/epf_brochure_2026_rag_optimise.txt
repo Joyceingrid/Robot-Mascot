@@ -1,0 +1,3002 @@
+EPF Engineering School - Plaquette générale 2026 (extraction optimisée RAG)
+
+Source: 2026-Plaq-generale-i-BAT-BD-page[1].pdf
+Nombre de pages extraites: 44
+Langue: français
+Usage prévu: base documentaire locale pour RAG / EPF-Bot
+
+Consignes d’utilisation RAG
+
+- Utiliser ce document comme source locale pour répondre aux questions sur l’EPF École d’ingénieurs.
+- Ne pas inventer d’informations absentes du document.
+- Pour les admissions, frais, dates et procédures officielles, conseiller de vérifier auprès de l’EPF.
+- Chaque section conserve le numéro de page pour faciliter la traçabilité.
+
+---
+
+Synthèse rapide pour le RAG
+
+Identité
+- EPF désigne EPF Engineering School / EPF École d’ingénieurs.
+- L’EPF est une école d’ingénieurs généraliste engagée dans les transitions.
+- Campus mentionnés: Paris-Cachan, Troyes, Montpellier, Saint-Nazaire.
+
+Chiffres clés extraits
+- 2 600 étudiants.
+- 4 campus en France au cœur des villes.
+- 3 programmes ingénieur habilités par la Commission des Titres d’Ingénieur.
+- 3 bachelors.
+- Plus de 800 partenaires français et internationaux.
+- 15 000 alumni en France et à l’étranger.
+- 50 associations étudiantes.
+- 48 semaines de stage tout au long de la formation.
+- 35 % de jeunes femmes.
+
+---
+Page 1
+
+EPF
+ENGINEERING
+SCHOOL
+ÉCOLE D’INGÉNIEURS
+DANS LES TRANSITIONS
+GÉNÉRALISTES ENGAGÉE
+PARIS-CACHAN . TROYES . MONTPELLIER . SAINT-NAZAIRE
+
+---
+
+Page 2
+
++ de 800 partenaires
+français et internationaux
+15 000 alumni
+en France et à l’étranger
+3programmes ingénieur
+habilités par la Commission
+des Titres d’Ingénieurs
+3 bachelors
+35%
+de jeunes
+femmes
+Depuis un siècle, l’EPF innove pour former des ingénieur- e- s
+en adéquation avec les défis de leur temps. Aujourd’hui,
+les enjeux climatiques, énergétiques, de l’intelligence
+artificielle ou de santé, par exemple, irriguent nos formations pour vous
+préparer à agir en professionnels donnant du sens à vos actions.
+Rejoindre l’EPF, c’est rejoindre une école d’ingénieur- e- s qui a
+choisi de placer ses étudiants au cœur de ses préoccupations.
+Notre objectif est de vous fournir les clés du succès grâce à
+un investissement en pédagogie, un accompagnement de
+proximité et un environnement de formation épanouissant.
+Rejoindre l’EPF, c’est rejoindre une école qui a fait de la diversité
+des parcours une richesse autant qu’une opportunité. Nous
+accompagnons votre projet grâce à un large choix de formations en
+adaptant nos pédagogies à la diversité des expériences vécues.
+Rejoindre l’EPF, c’est rejoindre un collectif qui, depuis toujours, est
+sincèrement engagé dans l’évolution de la société. L’enjeu d’une pleine
+égalité entre femmes et hommes reste un moteur profond de notre
+action, tout comme l’accès des femmes au métier d’ingénieure.
+Rejoignez l’EPF, une école d’ingénieur- e- s à l’excellence humaine.
+Emmanuel Duflos, Directeur général de l’EPF
+Président de la Conférence des directeurs d’écoles
+françaises d’ingénieurs (CDEFI)
+2 600
+étudiants
+4 campus en France
+au cœur des villes
+48 semaines
+en stage tout au long
+de la formation
+L’EPF en chiffres
+50
+associations
+étudiantes
+10e école d’ingénieurs privée post-bac
+25e école d’ingénieurs
+
+---
+
+Page 3
+
+À PROPOS DE L’EPF
+3
+Enquête premier emploi 2025
+Promotion 2024
+LOCALISATION
+DÉLAIS D’INSERTION
+ont un emploi 3 mois
+après diplomation
+(y compris volontariat)
+ont eu un contrat
+signé avant
+leur diplomation
+92,7 %
+75,7 %
+SALAIRE
+43 065 €
+Salaire moyen brut annuel au 1er emploi
+des diplômés EPF primes incluses
+43K
+30K
+82K
+CHEMINEMENT VERS L’EMPLOI
+33,3 % des diplômés ont été embauchés
+à la suite de leur Projet de Fin d’Études
+Stage de fin d’études
+Apprentissage
+Réseaux sociaux professionnels (LinkedIn, ...)
+Sites internet d’entreprises
+Candidature spontanée
+Site internet spécialisé dans l’emploi
+Relations personnelles et autres
+Autres
+33,3 %
+14,7 %
+11 %
+9,3 %
+7,7%
+6,3 %
+5 %
+12,7%
+SECTEURS D’ACTIVITÉ DE L’EMPLOYEUR
+ont signé un CDI
+88,4 %
+42 135 €
+Salaire moyen brut annuel
+des ingénieurs en France
+primes incluses
+Île-de-France
+50,1 %
+Autres régions
+34,5 %
+International
+15,4 %
+Ingénierie et conseil - Bureaux d’études
+Numérique
+Industrie automobile, aéronautique, navale, ferroviaire
+Construction BTP
+Énergies
+Autres industries
+Métallurgie
+Autres
+37,2 %
+18,6 %
+8,6 %
+7%
+5,3 %
+3 %
+3%
+17,3%
+
+---
+
+Page 4
+
+4
+L’égalité femmes-hommes
+au coeur de la mission de l’EPF
+L’égalité femmes-hommes est, depuis la création
+de l’EPF, au coeur de son projet. Avec la stratégie
+2024-2028, cet engagement se renforce. L’objectif
+est d’atteindre la parité en intégrant 50% de femmes
+dans toutes ses formations et en assurant une
+présence féminine d’au moins 50% dans les projets d’INCUBACT’HER, son incubateur installé sur
+le campus de Paris-Cachan.
+L’ambition est de créer un environnement stimulant
+où chaque étudiant peut s’épanouir et réaliser son
+potentiel. En érigeant la parité en priorité, l’EPF offre
+ainsi l’opportunité de rejoindre une communauté
+dynamique, résolument tournée vers l’avenir et
+engagée à relever les défis de demain.
+- Le centenaire de l’EPF, un héritage pionnier
+inspirant pour bâtir l’avenir
+Le 4 novembre 1925 marque l’ouverture de la première école en France dédiée à la formation des
+femmes ingénieures, posant les bases d’un projet
+L’EPF Engineering School :
+vers l’excellence académique
+et un impact sociétal renforcé
+Avec son plan stratégique 2024-2028, l’EPF se réinvente pour renforcer son
+impact dans l’enseignement supérieur et la recherche, tout en réaffirmant ses
+valeurs d’émancipation et d’innovation, en particulier en faveur des femmes.
+visionnaire en faveur de l’égalité dans les carrières
+scientifiques. Cent ans plus tard, l’EPF fait de cet
+anniversaire une tribune pour réaffirmer son engagement historique et renouveler son ambition pour
+l’avenir. Forte de son expérience unique - avoir été
+pendant 70 ans la seule école d’ingénieurs 100 %
+féminine en France avant de devenir mixte - l’EPF
+fixe aujourd’hui un cap clair : atteindre 50 % d’étudiantes d’ici 2028.
+Bien au-delà d’une commémoration symbolique, ce
+centenaire se veut un manifeste vivant, déployé tout
+au long de l’année 2025 à travers une programmation
+ambitieuse. L’EPF mobilise ainsi sa communauté
+autour d’une conviction forte : l’ingénierie de demain
+doit être plus inclusive, plus créative et plus engagée.
+Depuis sa fondation, l’EPF a toujours su garder une
+longueur d’avance. Cette prise de parole s’inscrit
+pleinement dans son ADN et rappelle, à l’heure où
+notre société traverse des mutations majeures, la
+nécessité de repenser la formation des ingénieurs
+pour les cent prochaines années.
+Comment former des ingénieurs capables d’innover
+et de s’engager pour relever les défis technologiques, environnementaux et sociétaux ? Quelles
+compétences développer pour accompagner ces
+transitions ? Comment faire émerger une ingénierie
+plus inclusive ? Autant de questions qui structureront les débats et initiatives tout au long de cette
+année-anniversaire, fidèle à l’esprit pionnier de l’EPF.
+- Le ParityLab, un programme inédit pour
+promouvoir la diversité et la parité dans
+l’ingénierie
+Depuis janvier 2025, l’EPF a mis en place le ParityLab,
+une voie d’accès exclusivement réservée aux jeunes
+femmes. Fondé sur une sélection non compétitive,
+ce dispositif novateur propose un accompagnement
+personnalisé, centré sur l’insertion professionnelle et
+la déconstruction des stéréotypes de genre. Véritable
+laboratoire de recherche-action, le ParityLab s’inscrit
+dans une dynamique scientifique et pédagogique
+ambitieuse visant à lever les freins à la féminisation
+du secteur.
+- Un incubateur paritaire au service
+de l’entrepreneuriat étudiant
+Grâce à INCUBACT’HER, l’incubateur phare de l’école,
+
+---
+
+Page 5
+
+5
+les étudiants ont l’opportunité unique de transformer
+leurs idées en projets concrets qui répondent aux
+défis sociétaux contemporains. INCUBACT’HER se
+distingue comme le premier incubateur de l’enseignement supérieur à promouvoir une mixité dans
+ses critères d’admission, favorisant l’inclusion et la
+diversité parmi les futurs entrepreneurs et affirmant ainsi son soutien aux talents féminins dans
+l’entrepreneuriat.
+Le programme s’engage à incuber une start-up par
+an, directement issue des projets de recherche des
+étudiants, stimulant ainsi l’innovation directement
+à partir des travaux académiques. De plus, tous les
+étudiants bénéficient d’un parcours entrepreneurial,
+garantissant à chaque diplômé les compétences pratiques et une vision entrepreneurial solide.
+- Un stage d’immersion à destination des lycéennes
+L’EPF, en partenariat avec Vinci et l’association Elles
+bougent, a lancé en 2025 un programme destiné aux
+lycéennes de seconde afin de leur faire découvrir les
+métiers de l’ingénierie. Intitulé « Dans la peau d’une
+ingénieure », ce stage d’immersion aura désormais
+lieu chaque année sur les quatre campus de l’école,
+et pourra accueillir jusqu’à 80 jeunes filles pour une
+expérience unique mêlant exploration académique
+et immersion en entreprise.
+- La Fresque de l’Équité
+L’école a lancé pour la rentrée 2025, la Fresque de
+l’Équité pour tous ses étudiants de première année.
+Cet atelier interactif vise à sensibiliser étudiantes
+et étudiants aux enjeux de l’égalité des sexes et à
+déconstruire les stéréotypes de genre.
+- La Bourse Marie-Louise Paris
+La Fondation EPF favorise l’égalité des chances et
+l’accès à l’éducation pour toutes et tous en proposant
+la Bourse Marie-Louise Paris, une initiative qui vise
+à soutenir les jeunes filles talentueuses dans leur
+parcours d’ingénierie.
+Une pédagogie moderne et inclusive
+La refonte récente du cursus d’ingénieur généraliste
+qui intègre désormais pleinement les enjeux du
+développement durable et de l’intelligence artificielle
+démontre la capacité de l’EPF à s’adapter aux défis
+de notre temps. L’école forme des ingénieurs aptes
+à répondre aux besoins urgents de notre société
+tout en maîtrisant les technologies émergentes.
+Pour aller plus loin encore, 90 % de nos diplômés
+seront formés à la maîtrise des concepts liés à ces
+nouveaux enjeux d’ici 2028.
+Par ailleurs, l’EPF propose des parcours individualisés, permettant aux étudiants de personnaliser leur
+formation selon leurs aspirations. L’ouverture à de
+nouveaux profils académiques et universitaires, que
+ce soit à travers l’apprentissage, des spécialisations
+ou des projets, favorise l’épanouissement personnel
+et prépare les diplômés à un marché du travail en
+évolution rapide.
+- Devenir étudiant-entrepreneur :
+un statut pour les porteurs de projets
+Accompagnés par le Pôle Étudiants pour l’Innovation, le Transfert et l’Entrepreneuriat (Pépite) de leur
+région, ils réalisent leur stage dans leur propre structure et valident, avec leur responsable pédagogique,
+les travaux réalisés pour le compte de leur projet de
+création d’entreprise. Au sein du Pépite, réseau qui
+facilite la mise en relation entre étudiants, structures
+et entreprises, ils peuvent bénéficier d’une formation
+complémentaire en entrepreneuriat,
+d’un parrainage professionnel et d’un
+tutorat régulier.
+À PROPOS DE L’EPF
+Un impact sociétal maximisé
+par la Fondation EPF
+La recherche est un levier pour transformer la société.
+En tant que Fondation reconnue d’Utilité Publique
+et Etablissement d’Enseignement Supérieur Privé
+d’Intérêt Général (EESPIG), l’école allie excellence
+académique et innovation pour répondre aux grands
+défis sociétaux. Les étudiants sont au coeur d’une
+dynamique où la recherche de pointe rencontre une
+formation pratique. Grâce à une approche unique, les
+étudiants peuvent concrétiser leurs idées et avoir un
+impact, de la création de nouvelles technologies aux
+solutions pour des problèmes environnementaux.
+En rejoignant l’EPF, les étudiants intègrent un environnement où chaque découverte et projet de
+recherche avancent la société, tout en bénéficiant
+d’une formation de premier plan qui les prépare à
+faire la différence.
+Avec sa stratégie 2024-2028, l’EPF incarne une vision
+de l’enseignement supérieur où excellence académique rime avec engagement sociétal. En mettant
+l’accent sur l’égalité femmes-hommes, en adaptant
+ses parcours aux défis contemporains et en faisant
+de la recherche un moteur de changement, nous
+créons un environnement où les étudiants peuvent
+s’épanouir et contribuer à des projets d’envergure.
+Intégrer l’EPF, c’est choisir une école qui forme des
+ingénieurs à la pointe de l’innovation, prêts à faire
+une réelle différence dans le monde.
+
+---
+
+Page 6
+
+6
+Integration des sciences du vivant
+dans le tronc commun
+L’introduction des sciences du vivant dans les
+formations d’ingénieur généraliste se justifie
+pleinement par l’évolution des enjeux sociétaux,
+environnementaux et technologiques. Dans un
+monde confronté à des défis majeurs tels que le
+changement climatique, la transition énergétique,
+la sécurité alimentaire ou encore la santé globale,
+il devient essentiel que les ingénieurs possèdent
+une compréhension approfondie des systèmes
+biologiques. Cette intégration permet de former
+des professionnels capables de concevoir des solutions innovantes et durables, en s’appuyant sur les
+principes du vivant, que ce soit dans le développement de matériaux bio-inspirés, la bioénergie,
+l’agriculture de précision ou les biotechnologies.
+Elle favorise également une approche interdisciplinaire, essentielle pour répondre à la complexité
+croissante des projets d’ingénierie moderne.
+L’EPF propose un nouveau cursus d’ingénieur
+généraliste dont le cœur est une vision système
+qui s’appuie sur une formation transdisciplinaire
+élargie pour répondre aux enjeux des grandes
+transitions : climatique, numérique, industrielle et
+sociale. Le tronc commun se construit sur un socle
+multidisciplinaire qui propose une hybridation forte
+avec les sciences humaines et sociales (SHS) et les
+sciences du vivant.
+Dès la 1ère année, le programme mixe les disciplines fondamentales (mathématiques, physique,
+chimie, mécanique, numérique) avec les sciences
+du vivant, non pas en option mais au cœur du
+tronc commun. Cette hybridation vise à former des
+ingénieurs capables de développer une pensée
+systémique et de relever les défis complexes du
+monde de demain.
+Les étudiants apprennent à analyser les systèmes
+comme des écosystèmes techniques ou biologiques, en mobilisant aussi bien la thermodynamique que la biologie cellulaire, la mécatronique ou
+la microbiologie. Les programmes proposent une
+approche croisée où les enseignements combinent
+deux angles : matériaux bio inspirés qui mêlent
+mécanique des matériaux et bio chimie, systèmes
+complexes qui intègrent le vivant et le minéral et
+prépare les étudiants à leur l’interfaçage.
+Il acquiert dans sa vision système une compétence
+de réflexion élargie pour répondre à des enjeux
+écologiques et énergétique et s’inspire du bio
+mimétisme pour concevoir des systèmes performants et sobres.
+La pédagogie à l’EPF
+La pédagogie de l’EPF se distingue par une approche systémique et
+transdisciplinaire qui associe sciences de l’ingénieur, sciences humaines
+et sociales, et sciences du vivant, afin de préparer des ingénieurs capables
+de penser la complexité.
+Le modèle de formation encourage des projets
+pluridisciplinaires qui combinent des compétences en ingénierie avec des problématiques liées
+aux sciences de la terre et du vivant comme par
+exemple des projets sur la gestion des ressources
+naturelles, la gestion des risques naturels ou la
+biotechnologie.
+Une telle approche permet d’enrichir le cursus
+d’ingénieur généraliste avec une compréhension
+du monde du vivant, nécessaire pour répondre
+aux nouvelles typologies de contraintes de l’industrie : décarbonation, utilisation de nouvelles
+matières premières biosourcées et l’analyse de
+leur cycle de vie.
+L’ingénieur généraliste EPF développe une
+approche transversale des secteurs d’activité en
+intégrant, au-delà des sciences de l’ingénieur
+traditionnelles, les dimensions numériques, les
+enjeux du développement durable et les sciences
+du vivant dans sa réflexion et sa prise de décision.
+
+---
+
+Page 7
+
+7
+L’apprentissage sur les 4 campus
+L’EPF propose l’apprentissage pour sa formation
+ingénieur généraliste sur l’ensemble de ses 4 campus grâce au parcours FISEA (Formation d’ingénieur
+sous statut étudiant en apprentissage). Ce cursus
+hybride allie enseignements théoriques et expérience
+professionnelle. Celle-ci s’étend sur les 3 années du
+cycle ingénieur : la première année s’effectue sous
+statut étudiant, les deux suivantes sous statut d’apprenti. Durant ces 2 dernières années, l’étudiant est
+salarié d’une entreprise. Le parcours FISEA conduit
+au diplôme d’ingénieur généraliste EPF. L’étudiant
+apprenti assume une mission englobant les différents
+aspects techniques et humains et contribue ainsi
+activement à l’avancée technologique de l’entreprise.
+Public concerné et modalités d’admission
+- Avoir un niveau minimum Bac+2 scientifique ou
+technique (DUT, BTS, BUT ou équivalent) et validé
+120 ECTS
+- Admissions sur titre en 3e année (post CPGE, issus de
+DUT/BUT, Licences 3, bachelors, autres écoles d’ingénieurs), via un processus de sélection spécifique
+Objectif
+Offrir aux élèves-ingénieurs une professionnalisation encadrée et progressive, durant leurs deux
+dernières années de formation. Cette intégration
+dans le monde du travail leur permet d’acquérir
+des compétences validées par des expériences sur
+le terrain.
+Description du parcours et rythme d’alternance
+1ère année de cycle ingénieur (année Bac+3) :
+tronc commun à temps plein – Approche Systèmes
+La première année de cycle ingénieur est constituée d’un tronc commun (modélisation, simulation,
+mesure/captation et transmission de la donnée,
+commande et conception des systèmes, recherche
+et innovation, gestion et analyse de données, projet
+industriel, sciences humaines et sociales, deux langues vivantes) et de modules complémentaires leur
+permettant de préparer leur alternance :
+- Atelier 4P (Projet Personnel Projet Professionnel)
+- Atelier d’insertion professionnelle pour l’aide à la
+recherche d’entreprise,
+- Sensibilisation au droit du travail.
+2e et 3e année de cycle ingénieur
+(années Bac+4 et Bac+5)
+Chaque étudiant choisit une majeure parmi les 10 proposées. Le rythme d’alternance est le suivant (il peut
+varier à la marge selon les contraintes d’organisation) :
+Expérience internationale
+La mobilité internationale peut s’effectuer soit en entreprise d’accueil, soit en centre de formation d’accueil
+(établissement académique). Elle est d’une durée minimum de 9 semaines (possibilité de 12 semaines au
+maximum) d’activités académiques, professionnelles ou de recherche.
+Septembre à Janvier
+4A
+Janvier à Juin
+Entreprise/EPF
+21 semaines
+Entreprise/EPF
+22 semaines
+Juillet à Août
+Entreprise
+8 semaines
+Le second semestre peut se terminer par une période à temps complet en entreprise en juillet et/
+ou en août selon la date de début du contrat.
+2 semaines EPF et 19 semaines entreprise
+Périodes EPF : 1 semaine de cours et 1 semaine
+de projet / conférences thématiques
+12 semaines EPF et 10 semaines entreprise
+Alternance 1 semaine EPF et 1 semaine entreprise
+100 % du temps en entreprise
+Septembre à Janvier
+5A
+Janvier à Juin
+Entreprise/EPF
+22 semaines
+Entreprise/EPF
+20 semaines
+11 semaines EPF et 11 semaines entreprise
+Alternance 1 semaine EPF et 1 semaine entreprise
+2 semaines EPF et 18 semaines entreprise
+Périodes EPF : 1 semaine de cours et 1 semaine
+de conférences thématiques
+Juillet à Août
+Entreprise
+9 semaines
+Le second semestre peut se terminer par une période à temps complet en entreprise en juillet et/
+ou en août selon la date de début du contrat.
+100 % du temps en entreprise
+
+---
+
+Page 8
+
+8
+Des liens forts avec les entreprises
+Des stages encadrés dès la première année
+Une des priorités de l’EPF est de former des ingénieurs polyvalents et opérationnels en entreprise
+dès l’obtention de leur diplôme. Pour s’y préparer,
+les élèves-ingénieurs réalisent tout au long de leur
+cursus plusieurs stages obligatoires conventionnés,
+en entreprises, en laboratoires de recherche ou au
+sein d’associations en France ou à l’étranger.
+Les stages en entreprise, les experts et professionnels qui interviennent
+dans les cursus de formation, la pédagogie par projets, les réseaux des fidèles
+entreprises et 15 000 alumni contribuent à établir des liens étroits et à
+développer des relations solides entre le monde professionnel et l’école.
+ANNÉE 1
+ANNÉE 2
+Stage d’exécution
+Stage engagement citoyen
+4 semaines
+entre début juillet et fin août
+4 semaines
+entre début juillet et fin août
+ANNÉE 4
+ANNÉE 5
+16 semaines minimum
+de septembre à décembre
+24 semaines minimum
+à partir de janvier
+Stage élève-ingénieur
+Projet de Fin d’Études (PFE)
++de 3 000 
+offres de stages
+par an
+1 800 
+entreprises recrutent
+des stagiaires EPF
+sont organisés chaque année sur l’ensemble de nos
+campus pour aider nos étudiants à élaborer leur
+projet professionnel et se projeter dans leur carrière :
+- Forum Carrière, pour la recherche du Projet
+de Fin d’Études,
+- Forum Primo Sphère, pour la recherche
+du stage élève-ingénieur ou d’un contrat
+en alternance,
+- Forum Impact et Solidaire, pour la recherche
+d’un stage de sensibilisation et de participation
+à la vie citoyenne,
+- Conférences métiers et tables rondes avec
+les recruteurs et les ingénieurs,
+- Visites d’entreprises,
+- Afterwork avec les alumni,
+- Ateliers d’accompagnement au projet
+professionnel.
+Le Forum Carrière multicampus est l’occasion de
+réunir nos partenaires
+entreprises, venus recruter
+leur futurs talents.
+2 600
+rencontres
+étudiants - entreprises
++ de 100 événements
+Le diplôme ingénieur EPF :
+un passeport pour l’emploi
+
+---
+
+Page 9
+
+9
+Les entreprises* qui recrutent nos diplômés
+* Liste non exhaustive
+Au service de l’employabilité de ses étudiants et jeunes
+diplômés, le Career Center de l’EPF accompagne chaque
+talent tout au long du cursus et à l’entrée dans la
+vie professionnelle. Structuré autour de cinq piliers -
+développement personnel et professionnel, insertion,
+réseautage, mentorat et gestion de carrière - il propose
+un accompagnement individualisé et progressif.
+Les élèves-ingénieurs bénéficient d’un large éventail
+d’actions concrètes :
+- Ateliers pratiques (CV, lettre de motivation, préparation aux entretiens, stratégie de recherche de stage
+ou d’alternance, optimisation du profil LinkedIn,
+négociation salariale…) ;
+- Coaching individuel et conseils personnalisés en
+gestion de carrière ;
+- Conférences dédiées aux dispositifs de premier
+emploi (Graduate programs, V.I.E, etc.) ;
+- Accompagnement à la recherche de stage à l’international et à l’activation du réseau professionnel.
+En lien étroit avec les alumni et les entreprises partenaires, le Career Center EPF constitue un levier
+stratégique pour favoriser l’insertion durable des
+jeunes diplômés et leur offrir toutes les ressources
+pour construire une carrière épanouissante et adaptée
+aux enjeux d’un monde en transformation.
+Un réseau fort de 15 000 ingénieurs
+diplômés EPF
+L’EPF forme des ingénieurs depuis 1925, ce qui fait
+d’elle une école forte d’un réseau de 15 000 diplômés.
+En France ou à l’international, les ingénieurs EPF ont
+intégré aussi bien des grands groupes que des PME
+et des start-up formant un grand réseau solidaire.
+L’association AEPF réunit la communauté des alumni
+EPF. Elle permet de soutenir les jeunes diplômés
+dans leur recherche d’emploi et dans leur gestion
+de carrière, et favorise les échanges professionnels.
+L’association AEPF réunit la communauté des alumni
+EPF. Elle soutient les étudiants et les jeunes diplômés
+dans leur recherche d’emploi et dans leur gestion de
+carrière. Les échanges sont favorisés tout au long du
+cursus, comme lors de l’Alumni Job Fair, où des alumnis viennent présenter leur métier et leur parcours.
+La formation généraliste de l’EPF et son ouverture internationale favorisent
+une insertion professionnelle rapide, avec de très belles évolutions de carrière.
+Une insertion professionnelle performante
++ 1 000 entreprises s’engagent activement dans la professionnalisation
+des étudiants par le biais de la pédagogie ou d’événements organisés par l’école.
+- Ingénieur supply chain &
+logistique augmentée
+- Ingénieur en réalité
+virtuelle / augmentée
+- Ingénieur en mobilités durables
+- Ingénieur bâtiment bas carbone
+- Ingénieur en énergies
+renouvelables
+- Ingénieur en intelligence
+artificielle
+- Ingénieur IA responsable
+- Data Scientist
+Exemples de postes occupés
+À PROPOS DE L’EPF
+
+---
+
+Page 10
+
+10
+1A
+2A
+3A
+Projet innovation
+Projet mécatronique
+Projet numérique
+Stage engagement citoyen
+4 semaines
+Stage exécution
+4 semaines
+Tronc commun à tous les campus, construction
+d’un socle scientiﬁque, polytechnique et technologique
+Dispositif d’accompagnement
+selon spécialités de Terminale
+Une formation multidisciplinaire
+Au cours de leurs trois premières années, les
+élèves-ingénieurs vont apprendre à maîtriser des
+outils technologiques et acquérir des connaissances polytechniques, scientifiques et humaines
+qui fonderont un socle de compétences solide,
+indispensables pour leurs missions professionnelles futures.
+À partir de la 3e année, l’objectif de la formation
+transdisciplinaire est de développer l’identité d’ingénieur EPF en valorisant une « approche système »
+qui accompagne, avec l’appui d’outils professionnels, la formation des étudiants aux méthodes de
+conceptions industrielles.
+Pour optimiser leur potentiel, les étudiants bénéficient d’un suivi personnalisé afin d’optimiser leurs
+chances de réussite : coaching scolaire, tutorat entre
+étudiants ainsi qu’un suivi individuel par le responsable pédagogique de l’année de formation.
+L’ensemble de la formation repose sur des méthodes
+pédagogiques innovantes où l’étudiant est acteur
+de son apprentissage en particulier grâce aux
+plateformes numériques mises à sa disposition.
+30%
+Projets et travaux
+pratiques
+5%
+Cours magistraux
+65%
+Cours et travaux dirigés
+en petits groupes
+Pédagogie EPF
+Ingénieur généraliste EPF, un
+programme professionnalisant
+LE CYCLE LICENCE :
+Une formation généraliste de trois ans
+Mathématiques et Modélisation
+Physique, chimie, énergie
+Numérique
+Sciences de l’ingénieur
+Humanités (dont 2 langues vivantes obligatoires) Méthodes et découvertes de l’entreprise
+17 %
+20 %
+19 %
+24 %
+21 %
+Projet associatif
+Projet transversal numérique
+mathématiques
+Projet Écoconception d’un système (véhicule, éolienne, robot, etc.)
+Projets de modélisation
+Projet de réingénierie
+Projet industriel, création
+d’entreprise ou immersion
+en start-up
+À Troyes, possibilité de suivre
+la 3e année en anglais
+CYCLE LICENCE 3 ANS
+
+---
+
+Page 11
+
+LE CYCLE LICENCE :
+Parcours franco-québécois
+Créée en 1954, l’Université de Sherbrooke se situe
+à 150 km de Montréal et accueille aujourd’hui plus
+de 40 000 étudiants de 120 pays. Elle dispose de 2
+campus pour 9 facultés, avec des résidences et des
+installations sportives et culturelles remarquables.
+Cette expérience unique repose sur des critères
+spécifiques à cette formation :
+- Des promotions réduites : 40 étudiants maximum ;
+- Une expérience internationale enrichissante dans
+un cadre agréable ;
+- Des groupes d’études biculturels : les étudiants
+français et québécois sont dans la même classe ;
+- 4 stages obligatoires.
+Les étudiants rejoignent en 4e et 5e années le programme généraliste de l’EPF (dans les majeures de
+Paris-Cachan, Troyes, Montpellier et Saint-Nazaire).
+Ils peuvent également obtenir un double diplôme
+avec la maîtrise en génie mécanique, en effectuant
+leur 5e année ainsi qu’un semestre supplémentaire
+à l’Université de Sherbrooke.
+En complément du cycle licence généraliste, l’EPF propose une voie exclusive d’accès aux études d’ingénieurs
+via le parcours franco-québécois en partenariat avec
+l’Université de Sherbrooke. Accessible dès l’obtention
+du bac, ce parcours original permet de partir au Québec, lors de la 2e année, pour y suivre une année universitaire entière au département de génie mécanique
+de la Faculté de génie.
+“
+Après une année à Paris-Cachan, l’année à Sherbrooke est un changement complet
+et constitue une expérience extrêmement riche ! L’apprentissage d’une nouvelle culture
+est très intéressant et la découverte de nouvelles personnes ainsi que de
+la vie sur le continent nord-américain sont autant de faits marquants dans une vie.
+Tout cela donne envie d’y retourner pour valider une maîtrise et ainsi conclure
+la formation en beauté ! ”
+Virgile
+LORIDANT
+Ingénieur /
+Promo 2023
+ANNÉE 1
+ANNÉE 2
+EPF : Paris-Cachan
+Sherbrooke à la Faculté
+de génie mécanique
+ANNÉE 3
+ANNÉES 4 ET 5
+EPF : Paris-Cachan
+EPF : Paris-Cachan, Troyes,
+Montpellier, Saint-Nazaire
+Les étudiants peuvent également obtenir un double diplôme avec la maîtrise en Génie Mécanique,
+en effectuant leur 5e année et un semestre supplémentaire à l’Université de Sherbrooke.
+Déroulement du cursus
+LES DIPLÔMÉS INGÉNIEURS
+11
+En groupe réduit en cursus binational
+préparatoire pour l’échange avec le Québec
+Stage (possible au Québec)
+En cursus spécifique avec des
+étudiants québécois (avec stage)
+Programme généraliste, toutes majeures
+
+---
+
+Page 12
+
+12
+Pourquoi choisir ParityLab ?
+Le ParityLab est un programme inédit pour promouvoir la diversité et la parité dans l’ingénierie.
+ParityLab, intégré à notre formation généraliste, est
+bien plus qu’une admission dédiée aux femmes.
+C’est un véritable laboratoire de parité, soutenu par
+un programme de recherche-action innovant.
+- Un recrutement exclusivement réservé
+aux jeunes femmes
+Dès janvier 2025, via Parcoursup, l’EPF ouvre une
+voie d’accès dédiée aux femmes pour son cursus
+ingénieur généraliste. Un processus de sélection
+non compétitif qui valorise vos compétences et
+votre potentiel.
+- Un parcours de formation spécifique
+En plus du cursus ingénieur, bénéficiez d’un programme axé sur l’insertion professionnelle, conçu
+pour vous donner les clés de la réussite dans un
+environnement encore non paritaire. Apprenez à
+déconstruire les stéréotypes de genre et à décrypter
+les attentes des employeurs.
+- Un laboratoire de recherche-action
+Le ParityLab, adossé à ce programme, s’appuie sur
+des recherches scientifiques pour identifier les leviers
+de la féminisation dans les métiers de l’ingénierie.
+Vous serez accompagnée par des experts et des
+personnalités engagées pour la parité.
+L’EPF propose une nouvelle voie d’accès exclusivement réservée aux femmes
+pour le programme d’ingénieur généraliste. Organisée selon des modalités
+de sélection non compétitives, cette filière de recrutement offre l’opportunité
+d’intégrer un programme spécifique axé sur l’insertion professionnelle.
+ParityLab est le programme pour accompagner les jeunes femmes à atteindre
+leur plein potentiel dans leur future carrière !
+LE CYCLE LICENCE :
+Parcours ParityLab
+En France
+- 81% des femmes estiment
+que les hommes accèdent
+plus facilement aux
+postes à responsabilité
+en ingénierie
+Source : Enquête nationale Elles bougent « Carrières en Sciences : l’orientation est-elle encore genrée en 2024 ? »
+- 69% des femmes actives et
+59% des étudiantes souhaitent
+la création de programmes de
+mentorat ou de marrainage pour les
+accompagner dans leur parcours
+- 82% des femmes
+interrogées ont
+fait l’expérience de
+stéréotypes de genre
+durant leur parcours
+Contact :
+paritylab@epf.fr
+24%
+des ingénieurs
+en France, sont
+des femmes
+
+---
+
+Page 13
+
+13
+Digital Transformation and Supply Chain
+PARIS-CACHAN
+e-santé et Biomécanique
+PARIS-CACHAN
+Industries Aéronautiques et Navales Responsables
+SAINT-NAZAIRE
+Aéronautique et Espace
+Matériaux et Structures Durables
+PARIS-CACHAN
+Systèmes Numériques et Intelligents
+PARIS-CACHAN
+Ingénierie en Architecture Durable
+TROYES
+Design Industriel Durable
+TROYES
+Énergie et Environnement
+MONTPELLIER
+Data Sciences
+MONTPELLIER
+4A
+5A
+Projet Majeure
+Serious Game Entreprise
+Challenge 24h Innov’ Handicap
+Projet Majeure
+Deux ans pour se professionnaliser
+Possibilité de faire 2 ans d’alternance
+Stage élève-ingénieur
+16 semaines
+Stage Projet de Fin d’Études
+24 semaines
+Après 3 ans de formation pluridisciplinaire qui caractérise un véritable ingénieur généraliste, l’étudiant
+accède à un choix de 10 majeures réparties sur les
+différents campus, aﬁn de préparer sa carrière et
+développer des compétences professionnelles. La
+pédagogie par projet, qui était déjà développée sur
+le cycle licence, devient encore plus concrète en
+majeure. À partir de problématiques réelles apportées par des entreprises partenaires, les étudiants se
+structurent pour apporter une solution innovante.
+En plus d’encourager le travail en groupe, cette
+pédagogie favorise le développement de l’esprit
+d’équipe et de compétences transverses telles que
+le management, l’assertivité et la communication.
+En 5e année, les étudiants ont la possibilité d’être
+recrutés en contrat de professionnalisation. L’objectif
+est d’offrir aux élèves-ingénieurs une professionnalisation encadrée et progressive. Cette intégration dans le
+monde du travail, leur permettra d’acquérir des compétences validées par des expériences sur le terrain.
+En fonction de son choix de majeure, chaque
+étudiant pourra être amené à quitter son campus
+d’étude du cycle licence pour rejoindre son campus
+de majeure.
+LE CYCLE MASTER :
+Construire son projet professionnel
+LES DIPLÔMÉS INGÉNIEURS
+10 Majeures professionnalisantes
+CYCLE MASTER 2 ANS
+
+---
+
+Page 14
+
+14
+Aéronautique et Espace
+Matériaux et Structures Durables
+Avec une approche système en fil conducteur, les
+étudiants acquièrent des compétences élargies sur
+l’ensemble des problématiques liées à la conception
+d’un véhicule aéronautique ou spatial. Les projets
+menés au cours des deux années de la majeure
+Aéronautique & Espace leur permettent de mettre
+en œuvre ces compétences.
+Les étudiants finalisent leur profil ingénieur en 5e
+année en suivant l’un des deux parcours proposés :
+- Études & conception
+- Industrie Aéronautique & Spatiale
+Enseignements
+- Conduite de projets techniques complexes
+- Ingénierie systèmes appliquée
+- Sûreté de fonctionnement
+- Mécanique du vol - Dynamique des structures
+- Initiation au spatial - Soutien logistique intégré (SLI)
+L’objectif de cette majeure est de mettre en œuvre
+des solutions techniques innovantes dans la conception d’ouvrages et de structures complexes durables
+à impact environnemental réduit.
+Enseignements
+- Caractérisation des matériaux
+- Matériaux éco-conçus
+- Résistance des matériaux avancée
+- Pratiques de modélisation et simulation
+- Comportement microscopique
+- Fatigue - Fiabilité
+- Endommagement et ruine des structures
+Compétences
+- Connaître les types de comportements des matériaux, les paramètres les définissant afin de choisir le
+matériau adapté à l’élément et la structure à réaliser ;
+- Savoir modéliser une structure, mettre en œuvre
+les méthodes de calculs de structures et de simulation numérique et utiliser les outils numériques
+appropriés pour connaître sa réponse en contraintes
+et déformations ;
+- Savoir utiliser les outils numériques appropriés sur
+des problématiques précises et réalistes ;
+- Savoir analyser les matériaux à différentes échelles
+et connaître les méthodes de caractérisation des
+matériaux ;
+- Analyser les mécanismes du vieillissement et estimer la durée de vie d’une structure.
+Métiers visés
+- Ingénieur études en infrastructures génie civil
+- Ingénieur conception ou éco-conception
+- Ingénieur R&D en matériaux et structures
+- BIM manager
+- Ingénieur maintenance et réhabilitation
+- Assistance à maîtrise d’ouvrage
+Cette majeure forme des ingénieurs généralistes ayant une connaissance
+solide des secteurs d’activité de l’aéronautique et du spatial associée à une
+compétence forte en ingénierie système.
+Cette majeure offre aux étudiants de l’EPF un large panel d’enseignements
+sur l’étude des matériaux et des structures en général, avec des applications
+plus spécifiques dans les secteurs du génie civil et des transports.
+Compétences
+- Connaître et comprendre les enjeux de l’aéronautique et du spatial ;
+- Maîtriser et savoir mettre en œuvre une approche
+système ;
+- Comprendre la démarche de conception d’un avion
+ou d’un lanceur ;
+- Savoir analyser le comportement d’une structure
+en statique et en dynamique en vue de la dimensionner ;
+- Être en mesure de concevoir et dimensionner des
+systèmes mécaniques.
+Métiers visés
+- Ingénieur de bureaux d’études techniques
+- Ingénieur manager de projets transverses
+- Ingénieur en systèmes aéronautiques et spatiaux
+- Ingénieur maintenance aéronautique
+- Ingénieur opération - Ingénieur essais en vol
+CAMPUS DE PARIS-CACHAN
+CAMPUS DE PARIS-CACHAN
+
+---
+
+Page 15
+
+15
+Systèmes Numériques et Intelligents
+Digital Transformation and Supply Chain
+Outre une polyvalence et une ﬂexibilité certaines,
+cette majeure procure aux étudiants les éléments
+techniques ainsi que le recul nécessaire et la maturité
+intellectuelle pour faire d’eux de véritables spécialistes du domaine informatique.
+Enseignements
+- Langage Java
+- Web dynamique
+- Systèmes Unix/Linux
+- Système embarqué et système réel
+- Réseaux et infrastructure
+- Cryptographie
+- Intelligence artiﬁcielle
+- Virtualisation
+- Introduction à l’informatique quantique
+- Ingénierie des modèles
+- Blockchain
+En 2e année de la majeure, les étudiants ont le choix
+entre 2 parcours :
+- Un parcours réindustrialisation et relocalisation
+(gestion de la production et de la logistique)
+- Un parcours digitalisation (gestion des systèmes
+d’information et analyse de données pour la performance industrielle)
+Enseignements
+- Manufacturing processes - Financial plan & valuation
+- Project and risk management - Lean Management
+- Artiﬁcial intelligence & logistics
+- Transformation digitale
+- Social & environmental performance
+Compétences
+- Maîtriser les formalismes fondamentaux utilisés
+par les ingénieries pour innover et optimiser la
+- Comprendre le rôle et les enjeux d’un système
+- Comprendre les enjeux des systèmes productifs
+- Maîtriser les méthodes d’analyse ﬁnancière des
+activités industrielles et comprendre les impacts
+- Maîtriser les outils de gestion de projet d’innovation
+- Maîtriser les outils et les méthodes permettant
+l’amélioration des performances sociales et environnementales des entreprises.
+Métiers visés
+- Responsable de site logistique - Ingénieur méthodes
+- Consultant en dématérialisation et transition digitale
+- Data analyst - Responsable éco-conception
+- Consultant en gestion de l’innovation
+Compétences
+- Acquérir les compétences de design et de déve-
+- Comprendre les enjeux liés à la cybersécurité et la
+-
+- Maîtriser les méthodes de conception et de validation des systèmes d’information et des programmes
+- Connaître les outils permettant le traitement, le stockage, l’envoi et la mise à disposition des données.
+Métiers visés
+- Métiers du développement informatique
+- Métiers du conseil - Métiers de la donnée
+- Métiers de la sécurité informatique
+- Métiers de management - Métiers technologiques
+Cette majeure forme des ingénieurs généralistes ayant les compétences
+nécessaires au pilotage et à l’exécution de projets complexes mettant en œuvre
+les TIC. Les ingénieurs issus de cette formation sont des informaticiens de haut
+niveau parfaitement adaptés aux attentes sociétales. Ils sont capables de
+proposer et de mener à bien des projets de transformation numérique.
+Cette majeure forme des ingénieurs capables d’accompagner les transformations
+menées par les organisations industrielles. Ces transformations, qui font écho à
+des enjeux sociétaux aussi bien globaux que locaux, nécessitent des ingénieurs
+dotés de compétences techniques, organisationnelles et créatives.
+LES DIPLÔMÉS INGÉNIEURS
+
+---
+
+Page 16
+
+16
+e-santé et Biomécanique
+Couplés à de nombreux enseignements permettant
+au futur ingénieur de se familiariser avec le monde
+de la santé, deux parcours techniques sont proposés
+aux étudiants :
+- E-santé
+- Biomécanique
+Enseignements
+- Corps humain et pathologies
+- Rééducation fonctionnelle
+- Modélisation et commandes des systèmes robotiques
+- Réalité virtuelle pour la santé
+- Dispositifs orthopédiques (prothèses, orthèses, etc.)
+Cette majeure forme des ingénieurs généralistes capables de mettre leurs
+compétences au service du monde de la santé de sorte à concevoir des
+systèmes innovants dans le domaine de la biomécanique (prothèses, robotique
+médicale…), mais aussi dans le domaine de la e-santé (hôpital numérique,
+télémédecine, systèmes d’information…).
+Compétences
+- Maîtriser les techniques de l’ingénieur du monde
+médical ;
+- Comprendre les enjeux de la santé : l’impact du
+mode de vie et du vieillissement de la population ;
+- Acquérir les fondamentaux des outils de la medtech ;
+- Maîtrise et développement de dispositifs médicaux ;
+- Maîtrise d’exemples de technologies et de traitements de données dans la santé ;
+- Intégrer les démarches d’ingénierie dans un contexte
+réglementaire spécifique du domaine de la santé.
+Métiers visés
+- Ingénieur biomédical
+- Chargé des affaires réglementaires
+- Ingénieur conception de dispositifs médicaux
+- Ingénieur hospitalier - Ingénieur de recherche
+CAMPUS DE PARIS-CACHAN
+Ingénierie en Architecture Durable
+Cette majeure forme des ingénieurs généralistes
+capables de concevoir des bâtiments et des tissus
+urbains en utilisant de façon créative les nouvelles
+technologies et en intégrant les aspects de durabilité.
+C’est une formation multidisciplinaire qui permet
+aux ingénieurs d’avoir un regard global avec des
+compétences transversales : efficacité énergétique,
+structures de bâtiments, confort et aménagement
+urbain. Elle donne aux étudiants les outils de conception de bâtiment et de villes pour un futur durable
+dans le respect de la réglementation en vigueur
+Enseignements
+- Génie des réseaux urbains
+- Programmation architecturale
+- Résistance des matériaux appliquée au bâtiment
+- Projet, calcul et rénovation du bâti
+- Acoustique du bâtiment - Thermique du bâtiment
+- Matériaux naturels et biosourcés pour la construction
+- Structure métallique & calcul parasismique
+Cette majeure propose un socle de compétences afin de répondre aux enjeux
+de la construction de ville et de bâtiments durables, au regard des transitions
+énergétique et numérique.
+Compétences
+- Connaissances approfondies des outils et des techniques d’aménagement territorial afin de répondre
+aux enjeux de développement urbain durable ;
+- Conception de bâtiments et d’espaces publics avec
+la prise en compte des interactions bâtiment-climat
+et les exigences environnementales ;
+- Prise en main des logiciels de réalisation des plans
+2D et des maquettes 3D ;
+- Appréhension de l’acoustique, de la thermique et
+de l’éclairage dans le bâtiment ;
+- Savoir calculer les structures et vérifier le dimensionnement des bâtiments existants sous l’action
+de charges statiques et dynamiques ;
+- Réalisation de maquettes numériques BIM.
+Métiers visés
+- Ingénieur programmation architecturale
+- BIM Manager
+- Ingénieur Efficacité Énergétique du Bâtiment
+et matériaux (EEB)
+CAMPUS DE TROYES
+
+---
+
+Page 17
+
+17
+LES DIPLÔMÉS INGÉNIEURS
+Énergie et Environnement
+À l’issue de cette majeure, les diplômés acquièrent
+un bagage de compétences scientifiques, techniques
+et managériales basées sur :
+- Une approche industrielle des modes et procédés
+de production, et des systèmes énergétiques ;
+- Les enjeux des réseaux de transport et de distribution électrique, hydraulique et gaz ;
+- Les aspects politiques, économiques, géopolitiques
+et réglementaires de l’énergie et de l’environnement ;
+- Les problématiques de gestion des ressources minérales et énergétiques.
+Enseignements
+- Gestion des réseaux intelligents
+- Production d’électricité nucléaire
+- Énergies marines - Droit international
+de l’environnement et géopolitique
+- Systèmes de management QSE
+- Modélisation des dynamiques spatiales
+Compétences
+- Savoir mettre en place un système de management
+de l’environnement ;
+- Être en mesure de réaliser un premier Bilan Carbone® simple en interne ;
+- Avoir une vue d’ensemble sur l’utilisation des bioprocédés dans le cadre de la bioénergie ;
+- Initiation à la réutilisation des eaux usées traitées
+(REUT) ;
+- Analyser l’impact environnemental d’un bâtiment
+de la construction jusqu’à la fin de son utilisation
+et apprendre à utiliser un logiciel de modélisation
+ACV bâtiment ;
+- Concevoir et piloter une politique RSE au sein d’un
+entreprise.
+Métiers visés
+- Ingénieur d’études - Ingénieur de recherche
+- Chef de projet - Chargé d’affaires
+- Responsable d’exploitation et/ou maintenance
+Cette majeure forme des ingénieurs flexibles et adaptables, aptes à résoudre
+les nouvelles problématiques industrielles, en lien avec la transition écologique.
+Un accent particulier est porté sur la place de la transformation numérique
+dans cette transition écologique.
+CAMPUS DE MONTPELLIER
+Design Industriel Durable
+Cette majeure vous donnera un ensemble de compétences en ingénierie mécanique (fabrication, industrialisation, simulation) tout en stimulant votre créativité.
+Au travers de l’étude des usagers, vous formulerez
+des réponses de conception adaptées aux nouvelles
+pratiques d’usage et de consommation, tout en réduisant leur impact environnemental.
+Elle a pour ambition de :
+- Transmettre des méthodes de conception et de
+simulation avancées ;
+- Former à de nouvelles technologies afin de concevoir des produits innovants, tout en réduisant leur
+impact environnemental ;
+- Sensibiliser aux enjeux du design et à l’interaction
+de l’utilisateur et du produit ;
+- Initier à l’industrialisation de produits et à l’impact
+de la conception sur une chaîne de production.
+Enseignements
+- Eco-conception et éco-innovation
+Cette majeure forme des ingénieurs en conception mécanique avec un socle
+de compétences supplémentaire en design afin d’imaginer, prototyper,
+et industrialiser des produits en prenant en compte leur impact environnemental,
+leur viabilité économique et l’expérience utilisateur.
+- Analyse de cycle de vie
+- Optimisation topologique
+- Tenue des matériaux et simulation mécanique
+- Design industriel et analyse de la valeur
+- Procédés de fabrication et production
+- Capteurs et virtualisation
+Compétences
+- Concevoir un produit en appliquant des méthodes
+avancées ;
+- Savoir représenter et manipuler virtuellement le
+produit en utilisant les nouvelles technologies ;
+- Fabriquer des produits personnalisés avec des
+systèmes de production moins impactants ;
+- Adapter la conception d’une pièce et mettre en
+œuvre les procédés de fabrication associés.
+Métiers visés
+- Ingénieur bureau d’études - Ingénieur bureau méthodes
+- Conseil en Analyse de Cycle de Vie
+- Ingénieur produit - Responsable d’un site de production
+CAMPUS DE TROYES
+
+---
+
+Page 18
+
+18
+Les objectifs de la majeure sont multiples :
+- Former des ingénieurs polyvalents et responsables ;
+- Maîtriser les enjeux de la transition énergétique
+et écologique ;
+- Développer une expertise technique pointue ;
+- Encourager l’innovation et l’adaptation ;
+- Renforcer les compétences en gestion et pilotage ;
+- Préparer à l’internationalisation des métiers de
+l’ingénieur.
+Enseignements
+- Production industrielle - Procédés - Énergétique
+- Ecologie industrielle - Numérique responsable
+- Gestion et Communication - Pilotage
+- Innovation industrielle
+- Management des procédés aéronautique et navale
+Compétences
+- La gestion et l’optimisation des modes de production pour l’industrie aéronautique et navale ;
+- La maîtrise de la législation en matière d’énergie
+et d’environnement ;
+- Le contrôle des processus industriels ;
+- L’évaluation et la gestion des risques industriels
+pour prendre des décisions stratégiques.
+Métiers visés
+- Ingénieur production - Ingénieur en transition
+- Ingénieur en génie des procédés
+- Responsable RSE - Ingénieur en qualité
+- Chargé de production - Responsable maintenance
+- Ingénieur en efficacité énergétique
+Cette majeure propose une formation innovante et complète, adaptée aux défis du
+21e siècle. En abordant des thématiques cruciales telles que le changement
+climatique, la transition énergétique et écologique, l’économie circulaire, ou encore
+l’intelligence artificielle et le pilotage des processus industriels, cette majeure
+prépare des ingénieurs à la fois polyvalents, agiles et visionnaires.
+CAMPUS DE SAINT-NAZAIRE
+Industries Aéronautiques et
+Navales Responsables
+Data Sciences
+Les deux piliers principaux de la majeure sont l’apprentissage par la pratique (learning by doing) dans
+l’ensemble de ses enseignements (mathématiques,
+informatique comme pour la gestion de projet AGILE) et
+une immersion complète en anglais pour permettre une
+dimension internationale (entrante comme sortante).
+En explorant toutes les facettes du monde de l’IA
+et de la Data, cette majeure permet d’adresser une
+grande variété de métiers de la Data (Analyst, ML
+Engineer, Data Engineer, Data Quality Officer) et du
+Numérique en général (DevOps, Full-stack Engineer).
+Enseignements
+- Infrastructure - API et Microservices
+- DevOps - Cloud - Analyse et fouille de donnée
+- Business Intelligence
+- IA, Machine Learning and Deep Learning
+- Traitement du Langage, Vision par Ordinateur
+- Gouvernance des données
+Cette majeure forme des ingénieurs capables à la fois de fournir des informations
+stratégiques aux équipes commerciales, de modéliser des systèmes complexes à
+l’aide de l’apprentissage automatique et de l’IA, et de développer et déployer des
+services et des systèmes d’information utiles pour les entreprises et les laboratoires.
+Compétences
+- Savoir développer collaborativement des services
+Data et IA et les déployer en entreprise ;
+- Fournir des indicateurs stratégiques aux équipes
+métiers, automatiser le reporting et valoriser les
+données non-structurées (texte, image, graphes) ;
+- Modéliser des systèmes complexes grâce à l’IA
+et au Machine Learning et les convertir en outils
+concrets disponibles pour les utilisateurs finaux ;
+- Accompagner les entreprises dans leur transformation numérique (Gouvernance des données, IAs
+Génératives, Impacts socio-environnementaux et
+réglementation).
+Métiers visés
+- Data Analyst - Data Engineer
+- ML Engineer - DataOps
+- DevOps - Full-stack Engineer
+CAMPUS DE MONTPELLIER
+
+---
+
+Page 19
+
+19
+LES DIPLÔMÉS INGÉNIEURS
+Louise BOUR
+Ingénieure / Promo 2023
+“
+Mon double diplôme a enrichi mon développement
+personnel et professionnel, au-delà de ce qu’une
+formation uniquement à l’EPF aurait pu offrir.
+Sur le plan personnel, j’ai gagné en maturité et
+en ouverture culturelle en vivant à l’étranger,
+découvrant des perspectives et des cultures diverses.
+Professionnellement, étudier à Georgia Tech a
+renforcé mes compétences en anglais technique
+et élargi mon réseau dans deux pays. Le double
+diplôme EPF-Georgia Tech m’ouvre des portes vers
+des carrières internationales, très prisées par les
+recruteurs pour leur valorisation des expériences
+à l’étranger et de l’adaptabilité culturelle. ”
+Les doubles diplômes
+adaptés à votre majeure
+À l’EPF, nous croyons fermement que l’avenir de l’ingénierie réside dans
+l’hybridation des compétences et des perspectives. Nos parcours certifiants et
+bi-diplômants en partenariat avec des écoles et universités en France ou à
+l’international offrent une opportunité unique aux étudiants désireux d’élargir
+leurs horizons académiques et professionnels.
+Double diplôme, double avantage
+Les parcours bi-diplômants permettent aux étudiants
+d’obtenir non seulement un diplôme d’ingénieur
+de l’EPF, mais également celui d’une autre grande
+école ou université partenaire. Cette double reconnaissance académique constitue un véritable atout
+sur le marché du travail, ouvrant des portes dans des
+secteurs variés en France et à l’international.
+Acquérir une double compétence
+Les étudiants peuvent développer une double-compétence recherchée par les entreprises. Cela leur
+confère un avantage compétitif indéniable dans
+la construction de leur carrière professionnelle
+pour résoudre les défis complexes de demain et
+œuvrer à engager les transitions nécessaires pour
+une société plus durable.
+Les parcours proposés offrent également la possibilité aux étudiants qui le souhaitent de se spécialiser davantage dans un domaine spécifique de
+l’ingénierie. Que ce soit en architecture, en génie
+civil, en énergies renouvelables, en intelligence
+artificielle ou dans d’autres disciplines innovantes,
+nos programmes leur permettent d’approfondir
+leurs connaissances techniques tout en explorant
+de nouvelles opportunités professionnelles.
+En plus de votre diplôme d’ingénieur, vous pourrez
+compléter votre profil par l’une des certifications ou
+doubles diplômes accessibles, selon votre majeure,
+dans l’un des 17 établissements partenaires en France
+et à l’étranger (universités, écoles d’ingénieurs ou de
+management) parmi lesquels :
+- MSc&T in Space Business Strategy through
+Entrepreneurship and Sustainability
+- CentraleSupélec
+- Diplôme d’ingénieur spécialisé en Génie
+atomique - Institut national des sciences
+et techniques nucléaires
+- MSc Ingénieur d’Affaires - Excelia Business School
+- Master Governing Ecological Transitions
+in European Cities - Sciences Po
+
+---
+
+Page 20
+
+20
+L’international
+au cœur de la formation
+Doubles diplômes à l’international à partir de la 4e ou 5e année
+- MSc en Allemagne - Hochschule Karlsruhe
+- MSc aux États-Unis - Georgia Institute of Technology (Atlanta & Lorraine)
+- Maîtrise au Québec - Université du Québec à
+Chicoutimi Université de Sherbrooke
+- Diplôme d’État d’Ingeniero Industrial en Espagne - Escuela Técnica Superior
+de Ingenieria de la Universidad del Pais Vasco
+- Master en Ingénierie Architecturale en Belgique - Université de Liège
+- Diplôme d’Ingénieur en Colombie - Universidad EIA
+- MSc en Irlande - University College Dublin
+- MSc au Royaume Uni - Cranfield University
+- Master au Brésil - Universidade Estadual de Campinas (UNICAMP)
+Cette expérience est complétée par l’apprentissage
+de deux langues vivantes obligatoires.
+Pour cela, l’école met en place de nombreuses offres
+et partenariats sur les cinq continents afin de répondre
+aux projets et aux ambitions de chacun. Néanmoins,
+nous accordons une attention spéciale aux établissements d’enseignement supérieur en Europe, avec
+pour but de favoriser des pratiques de mobilité plus
+responsables et respectueuses de l’environnement.
+L’EPF a créé un réseau de partenariats stratégiques
+avec un groupe restreint de partenaires académiques,
+en s’appuyant sur une politique de création de
+doubles diplômes afin de promouvoir la coopération
+en matière d’innovation pédagogique ainsi que de
+proposer une forte diversité de programmes de
+formation et de parcours aux étudiants.
+L’EPF a été labellisée « Bienvenue en France » par
+Campus France en raison de la qualité de son accueil
+aux étudiants internationaux. Nos étudiants bénéficient d’un environnement multiculturel où ils
+peuvent développer les compétences nécessaires
+pour répondre aux défis globaux de notre monde.
+Au-delà de l’expérience internationale d’un semestre
+minimum, l’EPF offre la possibilité à ses étudiants
+d’accéder à des cursus bi-diplômants dans l’une de
+ses universités partenaires.
+L’école accorde une importance primordiale à l’international dans la
+formation des ingénieurs EPF tout comme sur ses campus. Les étudiants
+ont l’opportunité d’effectuer une mobilité internationale, ce qui leur
+permettra de vivre une expérience inoubliable et de rajouter une dimension
+internationale à leur parcours.
+2 langues étrangères obligatoires
+100 % des cours en anglais
+dans 3 majeures du cycle master
+100 % des étudiants
+partent un semestre à l’étranger
+
+---
+
+Page 21
+
+21
++ de 170 partenaires dans le monde
+ALLEMAGNE
+- Berliner Hochschule
+für Technik
+- Technische Universität
+Dresden
+- Friedrich-AlexanderUniversität Erlangen-Nürnberg
+- Hochschule Mittweida
+- Hochschule München
+- Hochschule Pforzheim
+- Universität Stuttgart
+- Jade Hochschule
+Wilhelmshaven/
+Oldenburg/Elsfleth
+- Technische Hochschule
+Ingolstadt
+- Hochschule Karlsruhe –
+Technik und Wirtschaft
+- Westfälische Hochschule
+- Hochschule für Technik und
+Wirtschaft Dresden (FH)
+ARGENTINE
+- IUEAN- Inst. U Escuela
+Argentina de Negocios
+- Universidad de Buenos Aires
+- Universidad Nacional del
+Noroeste de la Provincia
+de Buenos Aires
+- Universidad Nacional
+de La Plata
+- Universidad Nacional del Sur
+- Universidad Nacional
+de San Juan
+- Universidad Nacional del
+Centro de la Provincia de
+Buenos Aires (UNICEN)
+- Universidad Tecnológica
+Nacional
+- Universidad Nacional
+de San Martin
+- Instituto de Enseñanza
+Superior del Ejército
+- Pontificia Universidad
+Católica Argentina, Santa
+María de los Buenos Aires
+AUSTRALIE
+- RMIT
+- Monash University
+AUTRICHE
+- FH JOANNEUM – University
+of Applied Sciences
+- MCI - Management
+Center Innsbruck
+BELGIQUE
+- Université de Liège
+- HELMo - Haute École
+Libre Mosane
+- KU Leuven
+- Haute École en Hainaut
+- Haute École Robert Schuman
+BRÉSIL
+- Universidade Estadual
+Paulista «Júlio de Mesquita
+Filho» (UNESP)
+- Universidade Federal
+de Santa Catarina
+- Universidade Federal
+da Bahia (UFBA)
+- Universidade Federal do Pará
+- Pontificia Universidade
+Católica do Rio de Janeiro
+- Universidade Estadual de
+Campinas (UNICAMP)
+- Universidade Federal de
+Minas Gerais (UFMG)
+- Universidade de São Paulo
+- Universidade federal
+de Pernambuco
+- Universidade Mato
+Grosso do Sul
+BURKINA FASO
+- Institut International
+d’Ingénierie de l’Eau et
+de l’Environnement
+CAMEROUN
+- Institut Saint Jean
+CANADA
+- University of Sherbrooke
+- Université du Québec
+à Chicoutimi
+CHILI
+- Universidad de Los Andes
+- Universidad Técnica
+Federico Santa María
+- Universidad de Chile
+CHINE
+- The University of
+Hong Kong
+- Hong Kong Polytechnic
+University
+- Hefei University of
+Technology
+- Tianjin University
+- University of Electronic
+Science and Technology
+of China
+- Chinese University of
+Mines and Technology
+- Beihang University
+COLOMBIE
+- Escuela Colombiana de
+Ingeniería Julio Garavito
+- Universidad EIA (Escuela
+de Ingenieria de Antioquia)
+- Universidad del Rosario
+CORÉE, RÉPUBLIQUE DE
+- Hallym University
+- Sungkyunkwan University
+- Sookmyung Women’s
+University
+- Myongji University
+CROATIE
+- Sveucilište u Rijeci
+DANEMARK
+- VIA University College
+ESPAGNE
+- Universitat Politècnica
+de Catalunya
+- Universidad del País Vasco /
+Euskal Herriko
+Unibertsitatea
+- Universidad Politécnica
+de Madrid
+- Universidad de Vigo
+- Universidad Carlos III
+- Universidad de Deusto
+- Universidad Europea
+de Madrid
+ESTONIE
+- Tallinn University
+of Technology
+ÉTATS-UNIS
+- Georgia Institute
+of Technology
+- University of California at
+Berkeley Clarkson University
+- University of California
+at Santa Barbara
+FINLANDE
+- Oulun Yliopisto
+- Satakunnan
+Ammattikorkeakoulu
+- Tampere University
+- Vaasan Ammattikorkeakoulu
+- Vasa Yrkeshögskola
+GHANA
+- Kwame Nkrumah University
+of Science and Technology
+HONGRIE
+- Budapesti Műszaki és
+Gazdaságtudományi Egyetem
+INDE
+- Netaji Subhas Institute
+of Technology
+- Chandigarh University
+- Lovely Professional University
+- Delhi Technological University
+- B.K Birla institute of
+Eng & Technology
+- Manipal University Jaipur
+- Banasthali Vidyapith
+- Mody University of
+Sciences & Technology
+- Birla Institute of
+Technology & Science
+- Graphic Era University
+- Shiv Nadar University
+- Vellore Institute of
+Technology
+INDONÉSIE
+- Institut Teknologi Sepuluh
+Nopember (ITS)
+ISRAËL
+- Holon Institute of Technology
+ITALIE
+- Università degli Studi
+di Bologna «Alma
+Mater Studiorum»
+- Università degli Studi di
+Modena e Reggio Emilia
+- Università degli
+Studi di Sassari
+- Politecnico di Torino
+- Università degli Studi di Udine
+LIBAN
+- Université Saint-Joseph
+MALAISIE
+- University Teknologi Petronas
+- Monash University Malaysia
+- Universiti Teknologi Malaysia
+- Universiti Sains Malaysia
+- Universiti Malaya
+MAROC
+- Université Privée de Fès
+- SUP MTI, Ecole Supérieure de
+Management, d’Informatique
+et des Télécommunications
+- Université Euro
+Méditerranéenne de Fès
+MEXIQUE
+- Instituto Tecnológico y
+de Estudios Superiores
+de Monterrey (ITESM)
+- Instituto Tecnologico y
+de Estudios Superiores
+de occidente (ITESO)
+- Universidad Autónoma
+de Chihuahua
+NORVÈGE
+- Universitetet i Agder
+NOUVELLE-ZÉLANDE
+- Auckland University
+of Technology
+OUZBÉKISTAN
+- Samarkand State University
+- National University of
+Uzbekistan «Mirzo Ulugbek»
+PAKISTAN
+- COMSATS University
+Islamabad CUI)
+PAYS-BAS
+- Hogeschool van Amsterdam
+PÉROU
+- Pontificia Universidad
+Católica del Perú
+PHILIPPINES
+- De La Salle University -
+Manila
+- Mindanao State University –
+Iligan Institute of Technology
+- Saint Louis University
+POLOGNE
+- Politechnika Bialostocka
+- Uniwersytet Ekonomiczny
+w Katowicach
+- Politechnika Krakowska
+- Politechnika Warszawska
+- Politechnika Lodzka
+- Uniwersytet TechnologicznoPrzyrodniczy im. Jana I
+Jedrzeja Sniadeckich
+ROUMANIE
+- Universitatea Tehnica
+din Cluj-Napoca
+- Universitatea Politehnica
+din Bucuresti (UPB)
+ROYAUME-UNI
+- Cranfield University
+SLOVAQUIE
+- Alexander Dubcek
+University in Trencin
+- Slovenská Technická
+Univerzita v Bratislave (STU)
+SLOVÉNIE
+- University of Ljubljana
+- Univerza v Mariboru
+SUÈDE
+- Chalmers tekniska högskola
+SUISSE
+- BFH Berner Fachhochschule
+TAÏWAN
+- National Taiwan University
+- National Taiwan University
+of Science and Technology
+(Taiwan Tech)
+- National Taipei University
+of Technology
+TCHÈQUE, RÉPUBLIQUE
+- Vysoké Ucení
+Technické v Brne
+THAÏLANDE
+- Kasetsart University
+- King Mongkut’s Institute of
+Technology Ladkrabang
+TUNISIE
+- Université de Sfax
+- ESPRIT
+- IIT - Institut International
+Privé de Technologie de Sfax
+TURQUIE
+- Middle East Technical
+University
+- Istanbul Teknik Üniversitesi
+VENEZUELA
+- Universidad Simón Bolívar
+VIET NAM
+- Vietnam National University
+Hanoi University of
+Science(VNU-HUS)
+- University of Science and
+Technology of Hanoi (USTH)
+- RMIT Vietnam
+Liste de partenariats 2024-2025, non-exhaustive, susceptible de modifications. Admissions soumises à un jury international (étude des
+résultats académiques, places disponibles limitées par établissement). Possibilité de paiement de frais de scolarité complémentaires.
+LES DIPLÔMÉS INGÉNIEURS
+
+---
+
+Page 22
+
+22
+La prépa technologique
+En deux ans, cette formation originale offre de réelles
+chances aux étudiants issus d’une terminale STI2D
+de poursuivre des études d’ingénieurs dans les
+meilleures conditions.
+La pédagogie de la prépa technologique de l’EPF a
+été spécifiquement imaginée pour des bacheliers
+STI2D et les petites promotions permettent un encadrement et un suivi spécifique pour chaque étudiant.
+À l’issue de ces deux années de prépa intégrée les
+étudiants ont la possibilité de suivre :
+- La formation généraliste : statut d’étudiant ;
+- La formation par apprentissage : statut d’apprenti.
+Les principaux enseignements sur les deux ans :
+- Mathématiques pour l’ingénieur : en relation directe
+avec les enseignements de sciences physiques et
+de sciences naturelles ;
+- Sciences physiques : mécanique, énergétique,
+électronique, optique, chimie, physique ;
+- Sciences technologiques : informatique, algorithme
+et réseaux, systèmes mécatroniques, conception
+des systèmes ;
+- Sciences humaines et langues : anglais, humanités,
+communication ;
+- Coaching : cours de méthodologie et d’organisation
+du travail, travail collaboratif, gestion de projets,
+connaissance de l’entreprise.
+Vous êtes en terminale STI2D et vous souhaitez vous orienter vers les études
+d’ingénieurs ? L’EPF vous propose une prépa technologique intégrée spécifique,
+sur le campus de Montpellier, pour vous accompagner et vous permettre de
+réussir vos études d’ingénieurs en 5 ans.
+Prépa technologique intégrée
+pour les Bac STI2D
+Une formation accélérée
+L’EPF propose à partir de février, une formation
+accélérée pour les étudiants en première année de
+PASS, LAS, prépa, licence scientifique, Math Sup,
+autres écoles d’ingénieurs ou BUT qui souhaitent
+se réorienter vers les métiers d’ingénieur tout en
+capitalisant sur les connaissances déjà acquises.
+La formation se déroule sur 16 semaines, de février à
+juin. Ce programme permet d’intégrer la formation
+généraliste directement en 2e année à la rentrée
+suivante sur un des quatre campus de l’EPF, selon
+les places disponibles.
+La formation se déroule sur 16 semaines, de février à juin.
+Véritable « fast-track », la rentrée décalée permet
+d’acquérir rapidement les connaissances dispensées
+à l’EPF en 1re année :
+- Mathématiques : mathématiques et abstraction,
+outils mathématiques pour l’ingénieur, outils numériques, techniques calculatoires ;
+- Sciences physiques : signaux et systèmes physiques,
+circuits électriques, thermodynamique, électromagnétisme ;
+- Sciences de l’ingénieur : mécanique, introduction à
+la technologie mécanique, introduction à l’ingénierie
+systèmes (initiation au logiciel CATIA – conception
+intégrée) ;
+- Technologies de l’information et de la communication : introduction aux TIC, projet web, algorithmique ;
+- Sciences humaines et sociales : anglais, connaissance de l’entreprise, communication.
+La Rentrée décalée permet aux étudiants de 1re année de PASS, LAS, prépa,
+licence scientifique, BUT, et autres écoles d’ingénieurs de se réorienter vers
+une formation d’ingénieur généraliste en cours d’année.
+La Rentrée décalée à l’EPF
+CAMPUS DE MONTPELLIER
+
+---
+
+Page 23
+
+23
+EPF
+HM (Munich)
+EPF
+HM (Munich)
+EPF
+LES DIPLÔMÉS INGÉNIEURS
+Le choix de ce programme se fait dès l’entrée en 1re
+année à l’EPF, afin de bénéficier sur 5 ans d’une interculturalité pédagogique, professionnelle et individuelle.
+Intégrer ce cursus binational Franco-Allemand de
+haut niveau, c’est :
+- Se professionnaliser dans un domaine porteur en
+pleine évolution
+- Apprendre à travailler dans un contexte international,
+grâce à 5 stages obligatoires ;
+- Se doter de réelles compétences interculturelles et
+internationales ;
+- Valoriser son CV et se positionner pour des recrutements internationaux ;
+- Maîtriser parfaitement l’anglais et l’allemand ;
+- Vivre ses études au sein d’un groupe multiculturel de
+30 étudiants et suivre des cours avec des étudiants allemands dès la 2e année et pour toute la suite du cursus ;
+- Bénéficier d’une pédagogie de proximité ;
+- Étudier à Munich dès la 2e année et vivre 2 ans minimum en Allemagne.
+L’EPF propose une formation d’ingénieur européen trilingue de spécialité
+en collaboration avec la Hochschule München. Elle permet d’obtenir le seul
+diplôme conjoint franco-allemand, spécialisé en robotique, production et
+industrialisation, habilité CTI / ASIIN.
+Justine FRIOUX
+Ingénieure / Promo 2024
+“
+J’aimais beaucoup les maths et la SI
+mais ma matière préférée était l’allemand.
+Je recherchais une formation qui me
+permettait de garder un pied dans chacune
+de ces matières. J’ai choisi ce programme
+pour son côté pluridisciplinaire mais surtout
+pour son côté unique. Cette formation
+à l’EPF était la seule en France qui me
+permettait d’étudier l’ingénierie et de passer
+la moitié de mes études en Allemagne.
+Elle était d’office mon premier choix. ”
+ANNÉE 1
+ANNÉE 2
+ANNÉE 3
+ANNÉE 4
+ANNÉE 5
+Dans un groupe réduit en cursus binational préparatoire,
+avec des cours de langues renforcés + stage (5 semaines)
+Immersion en Allemagne + stage (10 semaines)
+Campus de Paris-Cachan + stage (14 semaines)
+Immersion en Allemagne + stage (14 semaines)
+Campus de Paris-Cachan
++ Projet de Fin d’Études (26 semaines)
+CAMPUS DE PARIS-CACHAN
+MUNICH
+Diplôme d’ingénieur
+franco-allemand
+en Robotique, Production
+et Industrie du futur
+
+---
+
+Page 24
+
+24
+L’EPF forme sur les campus de Paris-Cachan, Montpellier et Saint-Nazaire
+des ingénieurs spécialistes en systèmes d’information et transformation
+des entreprises. La formation en trois ans se déroule par apprentissage
+et est reconnue par la Commission des Titres d’Ingénieurs (CTI).
+OPTION GÉNIE INDUSTRIEL
+OPTION ÉLECTRONIQUE AVANCÉE
+OPTION LOGISTIQUE ET MOBILITÉ DÉCARBONÉES
+CAMPUS DE MONTPELLIER
+Diplôme d’ingénieur
+par apprentissage
+en Systèmes d’information
+et Transformation des entreprises
+Un programme pour répondre
+aux besoins des entreprises
+Tronc commun d’enseignements
+- Systèmes d’information
+- Sciences - Communication
+- Entreprise
+Option Génie industriel
+- Modélisation d’un produit
+- Ingénierie Système
+- Introduction & PLM
+- Industrialisation d’un produit
+- Développement durable
+- Gestion de l’innovation
+- Organisation Industrielle & Supply Chain, etc
+Option Électronique avancée
+- Électronique avancée
+- Conception des cartes électroniques
+- Micro-contrôleur
+- Électrostatique et électromagnétisme
+- Traitement de signal analogique et numérique
+- Systèmes de transmission radio et optique
+- Industrialisation des cartes électroniques
+- Bus de communication
+- FPGA – VHDL
+- Capteurs et acquisitions de données, etc
+Option Logistique et Mobilité décarbonées
+- IA appliquée à la Supply Chain
+- Planiﬁcation et Ordonnancement
+- Logistique décarbonée
+- Achat et transport
+- Recherche opérationnelle
+- Modélisation des processus
+- Cybersécurité de la Supply Chain
+- Prévisions des ventes, etc
+80 % des apprentis embauchés
+avant l’obtention de leur diplôme
+95 % des diplômés trouvent
+un emploi en moins de deux mois
+100 %
+de la formation rémunérée
+La certification qualité a été délivrée
+au titre de la catégorie d'action suivante :
+ACTIONS DE FORMATION
+PAR APPRENTISSAGE
+
+---
+
+Page 25
+
+Rythme d’alternance en entreprise
+S5
+Septembre
+Décembre
+Période en entreprise
+Période à l’EPF
+Octobre
+Novembre
+Janvier
+Février
+S7
+S9
+Septembre
+Décembre
+Octobre
+Novembre
+Janvier
+Février
+S6
+Mars
+Juin
+Avril
+Mai
+Juillet
+Août
+S8
+Mars
+Juin
+Avril
+Mai
+Juillet
+Août
+S10
+Mars
+Juin
+Avril
+Mai
+Juillet
+Août
+Septembre
+Décembre
+Octobre
+Novembre
+Janvier
+Février
+La formation est menée en partenariat avec de
+grands noms de l’industrie, de l’informatique, des
+transports, de service aux entreprises mais aussi
+avec des PME et des start-up. L’école s’entoure de
+groupes tels que :
+Air Liquide, Airbus, EDF, Orange, Stellantis, Groupe
+Renault, Schneider Electric, Safran, SFR, Thales, Total,
+IBM, Capgemini, CGI, Air France, Groupe ADP, Allianz,
+Sage, Servair, Ariane Group, Sanofi, RTE, Enedis, Trixell,
+Renault Trucks, Xefi, CGE, General Electric, Hager,
+Bouygues Energie, Faurecia, Suez, Dassault, Nestlé,
+SNCF, Crédit Agricole et bien d’autres...
+LES DIPLÔMÉS INGÉNIEURS
+65%
+4A
+73%
+5A
+62%
+3A
+L’international
+Une mission à l’étranger de 12 semaines minimum est obligatoire pour l’obtention du diplôme
+d’ingénieur. Un niveau B2 en anglais est requis, avec un score minimum de 785 points au TOEIC
+afin d’obtenir le titre d’ingénieur.
+25
+Planning présenté à titre indicatif.
+
+---
+
+Page 26
+
+26
+Pendant trois ans, les étudiants sont formés pour
+devenir des professionnels polyvalents capables de
+collecter, administrer et analyser les données à des
+fins décisionnelles et possédant des compétences
+métiers diversifiées (prototypage, conception, vente,
+diffusion, production, maintenance, recyclage). À travers
+l’utilisation du numérique et l’analyse de la donnée,
+vous serez en mesure de participer à la conception, la
+production et la vente dans tous les secteurs d’activité.
+Les étudiants ont également la possibilité d’obtenir
+un double diplôme : Bachelor en ingénierie Data
+Sciences and Management, gradé licence, délivré
+par l’EPF et le Bachelor Business d’Excelia, renforçant ainsi leur employabilité sur le marché du travail.
+Enseignements
+- Management de projet
+- Commerce, négociation et relation client
+- Programmation python et web
+- Stratégie globale d’entreprise et organisation
+- Analyse d’audience et techniques de référencement (SEO/SEA)
+- Responsabilité sociétale en entreprise
+Compétences
+- Capacité d’innovation
+- Créativité, originalité et prise d’initiative
+- Gestion de projet à échelle internationale
+- Travail en équipe - Leadership
+Métiers visés
+- Data Analyst - Business Intelligence Analyst
+- Consultant en Transformation IA
+- Développeur Python - Développeur Web
+- Chargé d’affaires en services numériques
+- Chargé d’ingénierie data
+- Consultant en transformation digitale
+- Consultant en marketing digital
+- Assistant ingénieur d’affaires
+- Assistant manager projets digitaux
+Focus sur l’alternance
+Dès la deuxième année, la formation peut se dérouler en alternance, ce qui permet aux d’étudiants
+d’être formés rapidement et efficacement sur le terrain grâce une véritable expérience dans le monde
+professionnel.
+Ce contact régulier avec les entreprises permet
+aux étudiants de monter en compétences techniques et transversales. Dans ce cas, la formation
+est rémunérée et prise en charge a 100 % par l’entreprise d’accueil.
+“
+Ce bachelor a été pour moi l’opportunité de faire un cursus hybride qui allie le digital
+et le commerce. Il nous permet de voir tout le cycle de vie d’un produit, de sa conception
+à sa destruction/recyclage. Je me suis beaucoup épanouie dans ces études, mon rêve
+étant de travailler dans l’innovation IoT et Robotique.
+Ce qui m’a beaucoup plu également, c’est toute la pratique effectuée en cours ce qui
+permet de concrétiser la théorie. ”
+Alice MASSÉ
+Promo 2023
+CAMPUS DE PARIS-CACHAN
+Bachelor en ingénierie
+Data Sciences
+and Management
+L’EPF Engineering School, en partenariat avec l’école
+de management Excelia, propose sur son campus de ParisCachan le Bachelor en ingénierie Data Sciences and Management.
+Ce programme forme les étudiants aux métiers de l’analyse de données,
+du marketing et du management, en leur apportant une double compétence
+technique et managériale adaptée aux enjeux du numérique.
+en partenariat avec :
+
+---
+
+Page 27
+
+27
+LES BACHELORS
+Elle s’appuie sur des moyens innovants, en particulier
+la plateforme laboratoire énergétique EnergyLab et
+vise à permettre aux étudiants :
+- D’acquérir des connaissances sur les systèmes énergétiques thermiques et électriques ;
+- De manager la maintenance d’une installation ;
+- D’optimiser et contrôler des consommations d’énergie.
+À l’issue de la formation, l’étudiant obtient le Bachelor
+en ingénierie Énergétique et Environnementale – grade
+de licence (niveau Bac+3).
+Enseignements
+- Base de données et algorithmie
+- Simulation thermique dynamique
+- Éco-conception - Mathématiques pour l’ingénieur
+- Transition énergétique environnementale et numérique
+- Conversion de l’énergie
+Le Bachelor en ingénierie Énergétique et
+Environnementale, proposé sur le campus de Montpellier,
+répond aux enjeux environnementaux et énergétiques. Cette formation
+professionnalisante en trois ans forme des étudiants en maîtrise et optimisation
+de l’énergie et sur les usages des énergies renouvelables.
+Compétences
+- Connaître le fonctionnement et les caractéristiques
+des différents systèmes énergétiques afin de pouvoir les modéliser
+- Savoir opérer une chaîne de mesure dans l’objectif
+de récupérer des données et de superviser ces
+systèmes
+- Savoir analyser et exploiter ces données dans un
+objectif d’optimisation énergétique
+- Connaître le secteur de l’énergie, ses acteurs, son
+cadre juridique
+- Savoir travailler en groupe dans un environnement
+technique
+- Savoir utiliser les principaux outils de gestion de projet
+Métiers visés
+- Assistant ingénieur de bureau d’études
+- Assistant ingénieur d’exploitation
+- Consultant Énergie et Environnement
+- Auditeurs de réseaux de systèmes énergétiques
+- Chef de projet junior
+Focus sur l’alternance
+La troisième année en alternance permet aux étudiants d’être formés plus rapidement et efficacement
+sur le terrain, grâce à une véritable immersion dans
+le monde professionnel.
+Ce contact régulier avec les entreprises permet aux
+étudiants de monter en compétences techniques
+et transversales. Formation rémunérée et prise en
+charge à 100 % par l’entreprise d’accueil.
+Mickaël DAKICHE
+Promo 2023
+“
+J’ai choisi d’intégrer cette formation après
+avoir été en Formation Généraliste, au sein de
+l’EPF, car il y a bien plus de contenus pratiques
+et une spécialisation dès la première année.
+J’ai aussi choisi ce Bachelor car j’ai eu
+l’opportunité de faire un séjour à l’étranger en
+2e année, mais aussi parce que la 3e année se
+déroule en alternance, ce qui m’a permis d’avoir
+une vraie vision du monde du travail. ”
+Bachelor en ingénierie
+Énergétique et
+Environnementale
+CAMPUS DE MONTPELLIER
+
+---
+
+Page 28
+
+28
+Titre RNCP
+de niveau 6
+Les « Administrateurs Systèmes, Réseaux et Cybersécurité » sont qualifiés pour occuper divers rôles
+spécifiques aux technologies de l’information (IT)
+raison de leur formation exhaustive et de leurs compétences transversales.
+Ces professionnels maîtrisent la gestion des systèmes
+informatiques, l’administration des serveurs et bases
+de données, ainsi que la gestion des infrastructures
+réseau. Experts en sécurité, ils mettent en œuvre et
+surveillent des mesures pour protéger les données
+et systèmes. Leur polyvalence leur permet de jongler
+efficacement entre divers rôles en IT offrant une
+flexibilité essentielle pour optimiser les ressources
+et assurer une sécurité robuste.
+Enseignements
+- Gestion et maintenance des infrastructures
+systèmes
+- Configuration, gestion et sécurisation des
+infrastructures réseau
+- Amélioration continue des systèmes d’information
+- Mise en place de mesures de sécurité pour protéger
+les infrastructures
+- Gestion de projets numériques
+- Veille technologique
+Compétences
+- Gestion et optimisation des systèmes
+et virtualisation
+- Gestion de l’infrastructure réseau et cloud
+- Cybersécurité et protection des données
+- Gestion de projets infrastructure systèmes
+et réseaux
+Métiers visés
+- Administrateur systèmes et réseaux (et sécurité)
+- Administrateur systèmes (et sécurité)
+- Administrateur réseaux (et sécurité)
+- Administrateur infrastructures
+- Administrateur d’infrastructures et cloud
+- Administrateur cybersécurité
+- Responsable infrastructure systèmes et réseaux
+LES BACHELORS
+CAMPUS DE TROYES
+Bachelor en ingénierie
+Systèmes, Réseaux
+et Cybersécurité
+L’EPF propose sur son campus de Troyes, en partenariat
+avec 3IL Ingénieurs, le Bachelor en ingénierie Systèmes,
+Réseaux et Cybersécurité, reconnu par l’État et inscrit au RNCP – Niveau 6.
+Ce Bachelor, accessible après un Bac+2 dans le domaine du numérique, forme
+des professionnels hautement qualifiés pour divers rôles dans les technologies
+de l’information (IT).
+“
+Je suis issue de ce Bachelor, une formation très polyvalente qui nous permet
+d’acquérir un large éventail de compétences. Mon stage en start-up a renforcé mes
+connaissances et m’a donné une réelle expérience du terrain. Grâce à ce titre
+certifié, je suis aujourd’hui étudiante entrepreneure et je peux mener à bien mon
+projet professionnel. ”
+Christine NJIWA
+Promo 2025
+
+---
+
+Page 29
+
+29
+
+---
+
+Page 30
+
+30
+CAMPUS DE PARIS-CACHAN
+Mastère Spécialisé®
+Cybersécurité, Cyberdéfense
+et Gestion de crise cyber
+pour les OIV industriels
+et le secteur public
+Ce Mastère Spécialisé vise à former des managers et chefs
+de projet en cybersécurité IT et cybersécurité industrielle (ICS/CPS-OT) capables
+de gérer une équipe, concevoir, intégrer et auditer des Systèmes d’Information
+(SI) et des systèmes de Management de la Sécurité de l’Information (SMSI).
+Cette formation Bac+6, en alternance ou en formation continue, s’attache également à offrir une vision
+inter-organisationnelle, intégrant les exigences de
+cybersécurité dans les processus d’achats et dans
+la gestion des relations avec les fournisseurs et
+sous-traitants.
+Ce programme est soutenu par l’État dans le cadre de
+l’AMI Compétences et Métiers d’Avenir du programme
+FRANCE 2030, opéré par la Caisse des Dépôts.
+Enseignements
+- Garantir la cybersécurité des infrastructures de
+production
+- Développer, intégrer et évaluer la sécurité des solutions numériques
+- Assurer l’adaptation des dispositifs de cybersécurité
+pour répondre aux enjeux écologiques et sociétaux
+- Intégrer la cybersécurité dans les processus achats
+et dans les relations avec les fournisseurs
+- Garantir le maintien en condition opérationnelle
+et de sécurité
+- Convaincre et légitimer par une démarche de
+recherche et l’action
+Compétences
+- Développer, intégrer et évaluer la sécurité des solutions numériques
+- Assurer l’adaptation des dispositifs de cybersécurité
+pour répondre aux évolutions de la menace et aux
+enjeux écologiques et sociétaux
+- Intégrer la cybersécurité dans les processus achats
+et dans les relations avec les fournisseurs
+- Assurer l’évaluation et la gestion des risques et des crises
+- Garantir la continuité d’activités et des opérations
+de production et le maintien en condition opérationnelle de sécurité
+Métiers visés
+- Management et gouvernance de la cybersécurité
+- Architecture et intégration de solutions
+- Opérations de cybersécurité et SOC
+- Audit et évaluation de la sécurité
+- Expertise technique avancée
+- Formation et sensibilisation
+16
+37
+semaines
+de formation
+semaines
+en entreprise
+0 €
+Formation gratuite
+et rémunérée
+grâce à l’alternance
+Soutenu par l’État dans le cadre de l’AMI
+Compétences et Métiers d’Avenir du
+programme FRANCE 2030, opéré par la
+Caisse des Dépôts
+
+---
+
+Page 31
+
+31
+CAMPUS DE TROYES
+Master of Science ICE
+(Innovation, Creativity
+and Entrepreneurship)
+Cette formation a été créée en partenariat avec South
+Champagne Business School et en collaboration avec
+la Technopole de l’Aube et ses plus de 60 start-up.
+Accrédité par la Conférence des Grandes Écoles,
+ce programme est ouvert aux profils ingénieurs,
+managers et designers.
+Réalisé 100% en anglais avec l’accueil de plusieurs
+nationalités, le MSc ICE propose une approche pédagogique valorisant les projets, la mixité des profils
+d’étudiants et le travail en équipe sur de véritables
+projets innovants et sociétaux.
+Afin de renforcer leur culture entrepreneuriale et
+monter en compétence, les étudiants bénéficient
+d’une phase de « gainage entrepreneurial » : des
+rencontres avec des chefs d’entreprises, séances de
+networking, cycles de conférences, participation à
+des workshops et aux challenges innovation, rencontres avec des groupes lobbyistes de la Commission européenne.
+Organisation des cours
+12 mois dont 5 mois de stage ou de projet de création d’entreprise. Les cours se déroulent à l’EPF, sur
+le campus de Troyes, à YSchools (SCBS) et à l’École
+Supérieure de Design de Troyes.
+Objectifs
+- Innover dans un contexte international et professionnalisant
+- Savoir interagir avec toutes les parties prenantes
+d’un projet
+- Savoir gérer le cycle de conception d’un produit,
+de l’idée jusqu’à la fabrication
+- Créer sa propre entreprise
+Le Master of Science ICE (Innovation, Creativity and
+Entrepreneurship) vise à développer des compétences
+en ingénierie, management et design au service de l’innovation
+et de la création de valeur à travers l’intra ou l’entrepreneuriat.
+Débouchés
+- Chef de projet
+- Entrepreneur
+- Consultant en entrepreneuriat et innovation
+- Responsable d’innovation
+1
+0
+0
+
+%
+
+I
+N
+
+E
+N
+G
+L
+I
+S
+H
+LES FORMATIONS POST-MASTER
+2 écoles partenaires :
+l’EPF et South Champagne Business School
+5 mois de stage ou
+incubation de projet
+100 %
+des cours
+en anglais
+Des liens étroits
+avec le territoire
+- Le Young Entrepreneur Center (YEC),
+- Technopole de l’Aube,
+- Producteurs de Champagne.
+
+---
+
+Page 32
+
+32
+Une recherche appliquée
+qui accompagne les transitions
+Le développement d’activités de recherche à l’EPF a pour ambitions de
+participer au rayonnement de l’école, renforcer le lien formation-recherche,
+valoriser l’interdisciplinarité au regard d’objectifs de développement durable
+et participer au modèle économique de l’école. Une organisation idoine mise
+en place prenant en compte les ressources humaines et matériels de l’école
+repose sur un positionnement scientifique et technologique autour de
+3 enjeux sociétaux majeurs.
+Industrie innovante et responsable
+Dans le cadre de la politique nationale de réindustrialisation de la France, l’EPF développe des recherches
+disciplinaires autour de la mécanique des matériaux
+et des structures (fabrication, caractérisation, modélisation, simulation) et de la transition des organisations sociétales et industrielles. Ces deux champs
+disciplinaires concourent à une augmentation de la
+productivité et de la compétitivité du tissu industriel
+français dans un contexte de développement durable
+et de préservation des ressources.
+Santé et vivant
+L’ingénierie au service du bien-être et de la bio-diversité est au cœur de cet enjeu majeur. Il s’agit de
+participer au développement de connaissances
+sous deux aspects particuliers : la compréhension
+du comportement du corps humain (biomécanique,
+performance, handicap) dans différents scénarios et
+l’utilisation des ressources d’informations géographiques et d’intelligence artificielle dans la mesure
+de l’impact des activités humaines sur le développement local de la faune et de la flore.
+Énergie et environnement
+Cet axe de recherche interdisciplinaire étudie les
+activités anthropiques au regard de l’environnement
+par le prisme de deux secteurs industriels d’importance : le bâtiment et la gestion de l’eau. L’énergie
+dans le bâtiment (production, stockage, déperdition,
+consommation) est traitée à différentes échelles
+(matériaux, parois, bâtiment). Les recherches dans
+cet axe s’intéressent aussi aux stratégies de pilotage de l’énergie. Par ailleurs, l’impact des activités
+humaines sur la qualité et la pollution de l’eau en
+milieu urbain est également traité dans cet axe sous
+l’aspect physico-chimique principalement.
+Dans l’objectif d’offrir un cadre de recherche
+amont le plus épanouissant possible aux enseignants-chercheurs de l’EPF, l’école déploie des
+partenariats avec des Unités de Recherches prenant
+en compte la politique locale de site de chacun de
+ses campus. Les enseignants-chercheurs y sont
+accueillis en tant que chercheur pour y développer
+leur activité de recherche permettant la création
+de connaissances déployables par la suite au sein
+de leurs enseignements et des plateformes technologiques internes à l’école. Selon les champs
+disciplinaires et les campus, différents acteurs du
+monde académique collaborent à nos activités.
+D’autres partenariats sont en cours de mise en
+place, notamment dans le domaine de l’informatique et de l’intelligence artificielle.
+
+---
+
+Page 33
+
+- ÉNERGIE : PLATEFORME ENERGYLAB
+Campus de Montpellier
+Efficience énergétique des bâtiments intelligents et durables. Elle intègre plusieurs solutions techniques liées à la création d’énergie,
+son stockage et sa transformation au sein d’un
+même démonstrateur évolutif afin de gérer la
+gestion de l’énergie, la maîtrise des usages et
+l’autoconsommation.
+- FABRICATION ADDITIVE : PLATEFORME
+FABLAB – Campus de Troyes
+Nouvelles modalités de conception offertes par
+ce procédé de fabrication de pièces intégrant
+toutes les spécificités de conception, tant sur la
+tenue mécanique que les coûts environnementaux (recyclage, optimisation énergétique, etc.).
+- ENVIRONNEMENT : PLATEFORME GREENLAB
+Campus de Paris-Cachan
+Chimie environnementale dans un contexte
+mondial où l’usage de l’eau, son retraitement,
+son économie ou tout simplement son accès
+sont des enjeux sociétaux majeurs.
+- STRUCTURES INTELLIGENTES : PLATEFORME
+NEUROLAB – Campus de Paris-Cachan
+Structures et matériaux complexes monitorés
+dans le but d’en augmenter l’efficience, la durabilité, et de diminuer très sensiblement l’impact
+de l’activité humaine sur l’environnement.
+- BÂTIMENT BASSE CONSOMMATION :
+BBC+LAB – Campus de Troyes
+Comportement énergétique du bâtiment prenant en compte de façon originale le confort de
+l’usager. Il permet de tester sur un bâtiment à
+l’échelle 1 différentes solutions technologiques
+afin de construire les solutions d’habitation de
+demain.
+- SANTÉ ET BIOMÉCANIQUE : PLATEFORME
+3DMOTIONLAB – Campus de Paris-Cachan
+Analyse du mouvement 3D. Qu’il s’agisse du
+mouvement d’un drone ou d’un être humain dans
+une activité physique (sport) ou professionnelle
+(troubles musculo–squelettiques), le Lab permet
+de capter le mouvement complexe 3D dans un
+environnement de 150 m2 reconfigurable.
+LA VIE À L’EPF
+Les plateformes technologiques
+33
+
+---
+
+Page 34
+
+34
+sur la pédagogie universitaire, afin de communiquer
+sur ses projets, partager ses réflexions, ses pratiques
+et ses analyses avec la communauté éducative. Elle
+collabore étroitement avec les étudiants pour développer des approches efficaces visant à améliorer leurs
+performances d’apprentissage. Cette collaboration
+a donné lieu à la création de l’association « Cellule
+IPN Jr. » entièrement composée et dirigée par des
+étudiants ingénieurs.
+Le numérique au cœur de
+la transformation pédagogique de l’EPF
+L’EPF met à disposition des étudiants une plateforme
+numérique Moodle (https://moodle.epf.fr/) permettant
+la gestion des ressources pédagogiques et la mise en
+place des activités d’apprentissage et d’évaluation.
+Toutes les formations de l’école ont recours aux outils
+numériques et des équipements performants sont
+généralisés sur tous les campus de l’école (écrans
+interactifs, salles projets, Tech Lab etc.). Une réflexion
+poussée sur l’équilibre entre formation en présentiel
+et formation à distance (asynchrone) pour favoriser
+l’autonomie des étudiants a permis la généralisation
+d’une pédagogie en « Blended Learning » originale
+et aboutie. Cette approche est complétée par l’introduction de jeux de rôles et/ou escape-games, de
+pédagogies inversées et de pédagogies par projets.
+De nouvelles approches pédagogiques
+pour l’enseignement de la physique
+Une réforme de l’enseignement a été adoptée pour
+favoriser l’apprentissage de la physique, axée sur l’approche de la classe inversée. En s’appuyant sur des
+capsules vidéo, la mise en place d’un forum de questions-réponses, une évaluation régulière des acquis et des
+séances de travaux pratiques en présence de l’enseignant,
+l’EPF forme des ingénieurs capables de résoudre des
+problèmes complexes en mobilisant leur solide culture
+physique généraliste et scientifique. Le renforcement
+du lien entre les mathématiques et la physique, ainsi
+qu’une graduation progressive des TD, permettent aux
+enseignants d’accompagner les étudiants vers la réussite.
+La cellule innovation
+pédagogique & numérique (IPN)
+Créée en 2017, la Cellule IPN fédère les enseignants
+et les étudiants pour conduire la transformation du
+modèle pédagogique de l’EPF. Elle assure la mise en
+œuvre d’un plan de formation et d’innovation tout
+au long de l’année, axé sur les nouvelles pratiques
+et les usages du numérique, et accompagne les
+enseignants au quotidien dans leurs démarches
+et expérimentations pédagogiques en faveur de la
+réussite des étudiants.
+Le plan d’accompagnement, de formation et d’innovation se décline sous plusieurs formes :
+- Facilitation des échanges de pratiques et partages
+d’expériences entre enseignants et avec les étudiants ;
+- Formation des enseignants aux fondamentaux de la
+pédagogie, approche par compétences, motivation
+étudiant, démarche réflexive, pédagogies actives, etc ;
+- Pilotage de groupes de travail composés d’enseignants pour co-construire des solutions à des besoins
+identifiés et accélérer l’innovation pédagogique.
+Dans une démarche de valorisations des pratiques
+pédagogiques et d’amélioration continue, la cellule
+IPN contribue à la recherche en pédagogie appliquée
+et participe régulièrement à de nombreux colloques
+L’EPF se positionne comme une école engagée dans la mise en place
+de pédagogies innovantes. Celles-ci permettent aux étudiants de devenir
+acteurs de leur formation, de bénéficier de différentes manières d’apprendre
+et de développer aussi bien les compétences scientifiques et techniques que
+les soft-skills indispensables à l’ingénieur.
+La pédagogie EPF :
+innovante et participative
+
+---
+
+Page 35
+
+35
+Une école où s’épanouir
+et s’émanciper
+Ouvrir la voie des études d’ingénieur
+L’EPF s’engage pour l’accès aux écoles d’ingénieurs
+au plus grand nombre. L’école ouvre ses portes
+aux bacheliers STI2D et propose des formations en
+apprentissage. En ouvrant ses portes à différents
+profils, des étudiants en CPGE aux étudiants issus
+de formations universitaires, en France et à l’international, l’EPF fait de la diversité des parcours une
+richesse pour l’ensemble de ses étudiants.
+Les implantations de l’EPF à Paris-Cachan, Troyes,
+Montpellier et Saint-Nazaire, soutiennent également cette ambition de permettre aux étudiants,
+dans toute la France, de poursuivre une formation
+de qualité pour des métiers très demandés.
+Dédiée à la formation et à la recherche, l’EPF met
+tout en œuvre au quotidien pour offrir à ses étudiants un cadre propice à l’épanouissement et à
+l’émancipation dans le respect de chacun. L’école
+a à cœur d’offrir un cadre sécuritaire à ses étudiants
+sur l’ensemble de ses campus, et a mis en place un
+dispositif concret afin de lutter contre les violences
+sexistes et sexuelles ainsi que contre toute forme
+de harcèlement.
+Ce dispositif de tolérance zéro permet de reconnaître
+et prévenir les situations de harcèlement par le biais
+de formations et d’événements de sensibilisation
+tout au long de l’année, à destination des étudiants,
+des enseignants et des membres du personnel.
+Faciliter l’intégration des étudiants
+en situation de handicap
+Les étudiants vivant avec un handicap peuvent
+bénéficier d’une adaptation matérielle et pédagogique pour suivre leur formation le plus confortablement possible. Un « référent handicap » les
+accompagne, en fonction de leurs besoins, tout au
+long de leur formation.
+Sensibiliser l’ensemble des étudiants et du personnel à la question du handicap fait également
+partie des missions de l’école dans le but de former
+des ingénieurs responsables et engagés. Le comité
+handicap poursuit ses actions de communication
+comme le Challenge 24h Innov’Handicap ou des
+actions pédagogiques.
+Première institution à former les jeunes femmes aux métiers de l’ingénierie et
+avec aujourd’hui 35% d’étudiantes dans ses classes, l’EPF est de par son histoire
+et ses valeurs une école fondamentalement engagée et consciente du rôle
+qu’elle a à jouer dans la société.
+Christian BIGONG
+Ingénieur / Promo 2023
+“
+Ce que j’ai beaucoup apprécié lors de mes études
+à l’EPF, c’est l’attention portée par l’administration et
+les enseignants à l’égard des étudiants. L’accent est
+mis sur la dimension humaine plutôt que strictement
+sur les règlements. Quels que soient les problèmes
+rencontrés, il est toujours possible de trouver une
+solution grâce au soutien et à l’écoute bienveillante
+de l’équipe enseignante et du personnel administratif.
+Cette approche favorise un environnement
+d’apprentissage positif et encourageant. ”
+LA VIE À L’EPF
+
+---
+
+Page 36
+
+36
+Près de 50 associations pour
+s’engager, s’épanouir, se révéler
+Ces expériences sont valorisées dans le cursus
+académique par l’obtention de crédit ECTS. Avec
+près de 50 associations, l’EPF donne la possibilité à
+ses élèves-ingénieurs de prendre des responsabilités, de gérer de grands projets, de développer des
+compétences organisationnelles et managériales et
+de vivre de superbes aventures humaines.
+L’EPF donne l’opportunité aux étudiants de s’engager et de s’épanouir
+autour d’une thématique qui les inspire. S’engager dans une
+association, c’est participer à la cohésion qui donne sa force à l’école !
+Jérémie DUFOURMANTELLE
+Ingénieur / Promo 2023
+“
+Au sein du campus EPF de Montpellier, j’ai rejoint
+l’association Helphi, axée sur la solidarité locale et internationale.
+En m’impliquant activement, j’ai contribué à des actions variées,
+de collectes de jouets à des maraudes régulières distribuant des
+denrées. Mon choix s’est porté sur Helphi pour son engagement
+sociétal. Participer aux maraudes m’a permis d’acquérir
+un esprit solidaire et des compétences en communication,
+cruciales pour collecter des dons. Cette expérience m’a
+profondément enrichi, soulignant l’impact concret de gestes
+simples sur la vie des personnes dans le besoin. ”
+
+---
+
+Page 37
+
+37
+S’ouvrir
+Parce que se développer et partager ses passions est
+essentiel, tout au long de l’année de nombreux projets associatifs autour des arts, du cinéma, des jeux,
+des voyages, de l’interculturel, de l’astronomie ou
+encore de la musique sont proposés aux étudiants
+de l’EPF pour cultiver leur ouverture sur le monde !
+Entreprendre
+Pour tous les amateurs de nouvelles technologies
+avec des envies d’entreprendre, la Junior-Entreprise
+et toutes les associations en robotique, aérospatial,
+et innovations sont faites pour vous. Au programme :
+simulateur de vol, courses de drones, objets connectés, réalité virtuelle.
+De plus, les étudiants ont leur propre TechLab ! Ils
+achètent les imprimantes, les entretiennent, gèrent
+les projets étudiants…
+Se dépenser
+Avec plus d’une vingtaine de sports proposés, les
+étudiants de l’EPF ont la possibilité de découvrir de
+nouvelles activités sportives et de participer toute
+l’année à des tournois internes et compétitions
+inter-universitaires.
+Portez haut les couleurs de l’école lors d’événements
+comme la coupe de France des écoles d’ingénieurs,
+la Course Croisière EDHEC et plein d’autres !
+Réunir
+Créer et animer les grands événements de l’école
+comme le week-end d’intégration, le Gala, le congrès
+des associations, le forum des associations, représenter les étudiants au sein des instances administratives de l’école ou encore couvrir l’actualité des
+quatre campus, telles sont les missions que vous
+retrouverez dans les associations qui composent
+l’esprit « Grande École ».
+Soutenir
+Envie de participer à des projets humanitaires en
+France ou à l’étranger, de soutenir des étudiants
+en difficulté, d’aider à l’intégration des étudiants en
+situation de handicap ?
+Plusieurs associations solidaires ont été créées
+par des étudiants ayant l’ambition de donner de
+leur temps au service des autres, ainsi que leurs
+compétences techniques et humaines.
+Adrien LOOS
+Élève-ingénieur / Promo 2024
+Campus de Paris-Cachan
+“
+L’ambiance de l’école est excellente, surtout
+grâce aux nombreuses associations qui
+permettent de s’épanouir quels que soient ses
+centres d’intérêts. Le BDS de l’école propose
+beaucoup de sports et nous pouvons donc
+pratiquer ceux que l’on aime après les cours.
+Le BDE est aussi très actif et propose de
+nombreuses soirées et événements au cours de
+l’année. C’est super, surtout au début de l’année
+quand on ne connaît pas encore les autres
+étudiants. J’ai pu rencontrer beaucoup d’étudiants
+grâce aux associations et l’esprit de groupe qui y
+règne est vraiment ce que j’attendais d’une école.
+La vie étudiante est de très bonne
+qualité, c’est un vrai point fort ! ”
+LA VIE À L’EPF
+
+---
+
+Page 38
+
+4 campus en France
+au cœur des villes, 1 seule école
+Campus de Paris-Cachan
+Inauguré en janvier 2022, le campus de Paris-Cachan
+s’intègre dans l’Alliance pour les Sciences et la
+Technologie Paris-Cachan. L’école est installée
+dans un bâtiment de 16 000 m² d’infrastructures
+ultra-modernes, incluant des laboratoires innovants
+tels que le GreenLab, TechLab, NeuroLab et 3D
+motion Lab. Ces espaces équipés des technologies
+les plus avancées offrent un environnement idéal
+pour la formation et la recherche d’excellence.
+Niché au cœur d’un parc arboré de huit hectares
+classé «espaces verts protégés», le campus favorise la convivialité et les échanges entre étudiants
+et enseignants. À seulement 20 minutes de Paris,
+Cachan offre une très bonne qualité de vie avec
+ses rues commerçantes, sa riche offre culturelle
+comprenant théâtre, cinéma et festivals, ainsi que
+de nombreux équipements sportifs.
+La vie étudiante y est dynamique grâce à des associations actives et des espaces dédiés au travail collaboratif, à la détente et à l’apprentissage des langues.
+L’EPF Paris-Cachan offre ainsi un cadre d’études
+stimulant, alliant modernité, nature et accessibilité.
+Campus de Troyes
+Ouvert en 2010, le campus EPF de Troyes accueille
+ses étudiants dans un bâtiment basse consommation de 3 000 m², valorisant les énergies renouvelables. Depuis septembre 2023, le campus s’étend
+sur 6 500 m², intégrant des plateformes technologiques comme le FabLab et le BBC+ Lab, dédiées à
+la créativité, à la fabrication additive, et à l’efficacité
+énergétique. Cet environnement éco-responsable
+favorise l’enseignement, la recherche, et l’innovation.
+L’architecture novatrice du campus, axée sur
+le bien-être, propose des espaces modernes où
+technologies avancées et nature se rencontrent
+pour encourager les échanges, la collaboration et
+la détente. Ce cadre favorise l’épanouissement des
+étudiants au sein d’un environnement propice aux
+études et à la vie étudiante.
+Troyes, ville historique au riche patrimoine médiéval et viticole, est à seulement 1h30 de Paris. Alliant
+tradition et dynamisme, elle offre un cadre de vie
+attractif pour ses 11 000 étudiants, où modernité et
+culture se conjuguent pour un parcours étudiant
+stimulant et équilibré.
+38
+
+---
+
+Page 39
+
+39
+Campus de Montpellier
+Le campus de Montpellier accueille 700 étudiants,
+en plein cœur de la ville, à 10 minutes de la Gare
+St Roch et de la place de la Comédie. Avec un
+cadre de vie agréable, Montpellier se classe n°1 des
+meilleures villes étudiantes (palmarès l’Étudiant
+2023-2024) grâce à une attractivité internationale,
+une vie étudiante dynamique et un environnement
+en plein développement sur la mer Méditerranée.
+Polyvalent, le campus de Montpellier développe
+des activités de recherche, en particulier sur des
+problématiques environnementales et énergétiques. C’est pourquoi une plateforme expérimentale a été installée au cœur du campus en
+2020 : l’EnergyLab accompagne tous les étudiants
+de l’école (aussi bien ingénieurs que bachelors)
+dans leur recherche de solutions innovantes, en
+se focalisant particulièrement sur le pilotage des
+énergies renouvelables.
+Par ailleurs, le campus bénéficie de nombreux
+espaces d’apprentissage innovants qui permettent
+de développer de nouvelles formes d’enseignements. La vie étudiante est facilitée par les nombreux équipements du site. Un espace de vie
+« foyer » conjugue aspects pratiques et ludiques.
+Sa terrasse et tout le mobilier mis en place par
+le Bureau des Élèves offrent un lieu convivial de
+détente et de rencontres.
+Campus de Saint-Nazaire
+Le campus de Saint-Nazaire ouvre les portes de
+son nouveau campus.
+Dans une ville en pleine transition urbaine, le campus
+de Saint-Nazaire accueillera à terme 400 étudiants
+où les perspectives d’emploi sont déjà assurées grâce
+à la présence de grands groupes internationaux.
+Le campus est situé à l’entrée de la ville face à la base
+sous-marine. Cette localisation stratégique, dans un
+quartier en pleine mutation culturelle et touristique,
+offre un cadre privilégié et dynamique, favorisant
+échanges et partenariats. De plus, les locaux nazairiens de l’EPF répondent aux engagements de l’école
+vis-à-vis de la transition écologique, privilégiant des
+matériaux recyclés et géosourcés, avec optimisation
+des performances et gestion de l’énergie.
+Avec 2 500m² d’espaces, le campus se positionne
+comme un « bâtiment-école ». En plus d’héberger
+une plateforme technologique dédiée aux énergies
+renouvelables, il permet aux étudiants de disposer
+d’un terrain d’expérimentations grandeur nature.
+Ils peuvent ainsi se former à l’instrumentation et
+à l’exploitation des données, tout en découvrant
+des solutions techniques durables et accessibles
+à tous en s’appuyant sur des mesures réelles du
+bâtiment
+LA VIE À L’EPF
+
+---
+
+Page 40
+
+[Aucun texte extractible sur cette page.]
+
+---
+
+Page 41
+
+41
+Intégrer l’EPF
+Programme ingénieur généraliste
+▶ Vous êtes en terminale générale
+Intégrez le programme ingénieur généraliste
+en 1re année
+- Inscription sur Parcoursup en choisissant EPF
+Paris-Cachan, EPF Troyes, EPF Montpellier et/ou
+EPF Saint-Nazaire au sein du Concours AvenirBac
+à partir de janvier.
+- Sélection sur étude du dossier et selon les spécialités de terminale :
+- épreuves écrites le 2 mai 2026 ou
+- entretien de motivation le 11 avril 2026.
+- Frais de candidature AvenirBac : plus d’information
+sur www.concoursavenir.fr
+▶ Vous êtes étudiant de Bac+1 à Bac+4
+Intégrez la 1re année du programme ingénieur
+généraliste après un Bac+1, Math Sup, Math Spé
+filière TSI, BUT, L1, autres écoles d’ingénieurs
+- Inscription sur Parcoursup en sélectionnant
+Concours AvenirBac, puis en choisissant EPF
+Paris-Cachan, EPF Troyes, EPF Montpellier et/ou
+EPF Saint-Nazaire.
+Intégrez la 2e, 3e ou 4e année du programme ingénieur généraliste après un Bac+1, Bac+2, Bac+3 ou
+Bac+4 dans une formation scientifique : Maths Sup,
+Maths Spé filière TSI, BUT, L1, L2, L3, M1, autres écoles
+d’ingénieurs
+- Inscription sur Concours AvenirPlus : www.concours
+avenirplus.fr à partir de janvier 2026.
+▶ Vous êtes étudiant en prépa
+Intégrez la 3e année du programme ingénieur généraliste après une CPGE, filières :
+- MP, PC, PSI et TSI via CentraleSupélec / www.sceiconcours.fr
+- PT via AvenirPrépas / Banque PT
+Intégrez la 3e année du programme ingénieur
+généraliste après une prépa ATS :
+- ATS Génie industriel et Génie civil via Concours ATS /
+https://concours.ensea.fr/
+Programme ingénieur généraliste -
+parcours ParityLab
+- Inscription sur Parcoursup en choisissant le programme ParityLab puis en sélectionnant les campus
+de l’EPF au sein du Concours AvenirBac à partir
+de janvier.
+- Sélection selon étude des dossiers, mise en situation
+et échange avec un membre des équipes de l’EPF.
+Une jeune femme candidate au programme ParityLab EPF ne pourra pas candidater en simultanée
+par le processus Concours Avenir classique et par
+le processus spécifique ParityLab EPF.
+Prépa technologique
+Intégrez la prépa technologique avec un Bac STI2D
+- Inscription sur Parcoursup à partir de janvier. Après
+une étude du dossier, les candidats admissibles
+seront convoqués à un entretien de motivation le
+11 avril 2026.
+- Frais de candidature AvenirBac : plus d’information
+sur www.concoursavenir.fr
+- Résultat communiqué à l’ouverture de la phase
+d’admission de Parcoursup.
+Rentrée décalée
+Intégrez la Rentrée décalée de février et réorientez-vous sans perdre une année. La Rentrée décalée
+est ouverte aux étudiants inscrits en Santé – PASS
+ou LAS, aux étudiants de Maths Sup (MPSI, PCSI,
+PTSI, BCPST et MP2I), en licence scientifique, en
+BUT (GEII, GMP, MP) ou inscrits dans d’autres écoles
+d’ingénieurs.
+- Inscription début novembre sur www.concours
+avenirplus.fr. Entretiens de sélection après étude
+et validation du dossier.
+- Résultat d’admission communiqué rapidement
+après l’entretien.
+- Frais de candidature AvenirBac : plus d’information
+sur www.concoursavenir.fr
+NOUS REJOINDRE
+
+---
+
+Page 42
+
+42
+Programme ingénieur
+franco-allemand et programme
+ingénieur/parcours franco-québécois
+- Inscription sur Parcoursup en choisissant EPF formation franco-allemande et/ou EPF formation franco-québécoise à partir de janvier. Après étude du dossier, entretien en avril pour les candidats admissibles.
+- Résultat communiqué à l’ouverture de la phase
+d’admission de Parcoursup.
+Programme ingénieur par apprentissage
+en Systèmes d’information et
+Transformation des entreprises
+Intégrez la 1re année du programme ingénieur par
+apprentissage après un Bac+2, Maths Spé, BTS, BUT,
+L3. Réservé aux étudiants de moins de 30 ans.
+- Inscription sur https://ap.taleez.com/
+- Contacts
+À Paris-Cachan : apprentissage.cachan@epf.fr
+À Montpellier : apprentissage.monptellier@epf.fr
+A Saint-Nazaire : apprentissage.saint-nazaire@epf.fr
+Programmes Bachelor
+- Vous êtes en terminale
+Intégrez le Bachelor en ingénierie Data Sciences and
+Management ou le Bachelor en ingénierie Énergétique
+et Environnementale dès la 1re année. Profil admis :
+terminales générales, STI2D, STMG, STL, Bac professionnel scientifique présentant un excellent dossier.
+- Inscription sur Parcoursup à partir de janvier. Après
+étude des dossiers, les candidats admissibles sont
+convoqués à un entretien de motivation.
+- Frais de candidature AvenirBac : plus d’information
+sur www.concoursavenir.fr
+- Vous êtes étudiant de Bac+1 à Bac+4
+Intégrez les bachelors de l’EPF après des études en
+Santé –PASS ou LAS, un BTS, BUT, une licence technologique ou dans une autre école d’ingénieurs.
+- Inscription sur Concours AvenirPlus : www.concours
+avenirplus.fr à partir de janvier 2026.
+- Frais de candidature AvenirBac : plus d’information
+sur www.concoursavenir.fr
+Intégrez le Bachelor en ingénierie Systèmes, Réseaux
+et Cybersécurité uniquement en 3e année via Concours
+AvenirPlus.
+Master of Science ICE
+(Innovation, Creativity and Entrepreneurship)
+- Intégrez le MSc ICE après un Bac+4 (240 crédits
+ECTS), validé à l’EPF ou dans un autre établissement.
+Les étudiants internationaux peuvent intégrer le
+MSc ICE avec un bachelor. Selon votre parcours, le
+jury sera en mesure de vous inviter à un entretien
+de motivation en anglais.
+- Résultat d’admission rapidement après l’entretien.
+Mastère Spécialisé® :
+Cybersécurité, Cyberdéfense et
+Gestion de crise cyber pour les OIV
+industriels et le secteur public
+Admission sur dossier (CV, lettre de motivation,
+diplômes et justificatifs d’expérience professionnelle
+si VAAP ou formation continue).
+- Candidature sur https://admissions.epf.fr/
+- Tests à distance et entretiens à partir de février 2026
+Vous êtes étudiant étranger ou français suivant des études à l’étranger et vous souhaitez
+intégrer le Programme ingénieur généraliste, la Rentrée décalée, ou l’un des bachelors de L’EPF ?
+Si vous êtes en terminale dans un lycée étranger ou inscrit dans le supérieur à l’étranger, avec
+un enseignement scientifique, vous êtes concernés par une procédure d’admission spécifique.
+-  Inscription sur le portail d’admission de l’EPF : https://admissions.epf.fr/pegasus/
+- Pour toute question, contactez le service Admissions de l’EPF : admissions@epf.fr.
+Candidats internationaux
+
+---
+
+Page 43
+
+NOUS REJOINDRE
+Droits de scolarité 2025-2026
+- Formation généraliste
+Campus de Cachan et Montpellier : ..................................................................................................................................................... 9 880€
+Campus de Troyes et Saint-Nazaire : ....... 8 890€ (1re année)....... 9 640€ (2e et 3e année)........ 9 880€ (4e et 5e année)
+- Formations binationales (programmes franco-allemand et franco-québécois)�������������������������������������������������������9 880 €
+- Formation par apprentissage����������������������������������������������������������prise en charge des droits de scolarité par l’entreprise d’accueil
+- Prépa technologique pour les STI2D (Montpellier)�����������������������������������������������������������������������������������������������������������������������7 410 €
+- Rentrée décalée (Montpellier) rentrée en février 2026 �������������������������������������������������������������������������������������������������������������6 422 €
+- Bachelor en ingénierie Data Sciences and Management (EPF/Excelia)��������������������������������������������������� 1re année : 7 410 €
+prise en charge des droits de scolarité par l’entreprise d’accueil en 2e et 3e année
+- Bachelor en ingénierie Énergétique et Environnementale����������������������������������������������������������������1re et 2e année : 7 410 €
+prise en charge des droits de scolarité par l’entreprise d’accueil en 3e année
+- Bachelor en ingénierie Systèmes, Réseaux et Cybersécurité����������������������3e année (en formation initiale) : 7 410€
+ou prise en charge par l’entreprise en cas d’alternance
+- Master of Science ICE (Innovation, Creativity and Entrepreneurship)������������������������������������������������������������������������� 10 374 €
+
+�������������������������������(étudiants hors UE) 11 856 €
+Aides au financement
+AIDES DE L’EPF
+- Prêt d’honneur : accordé sur critères sociaux
+et pédagogiques aux étudiants de 5e année
+en situation exceptionnelle.
+- Aides de la Fondation EPF : aide d’urgence
+pouvant être accordée aux étudiants entre la
+2e et la 4e année ayant des difficultés financières
+imprévues au cours de leur scolarité.
+- Bourse Marie-Louise Paris : attribuée à de
+nouvelles étudiantes méritantes par leurs
+brillants résultats aux concours d’entrée à l’EPF
+et au bac disposant de ressources limitées.
+AIDES À LA MOBILITÉ INTERNATIONALE
+- Bourses ERASMUS
+- Aides à la mobilité de l’Université Franco-Allemande
+- Aides des collectivités territoriales
+AUTRES FINANCEMENTS
+- Indemnités/salaires perçus lors des stages
+- Contrat de professionnalisation en dernière
+année du programme ingénieur généraliste
+- FISEA : formation d’ingénieur sous statut
+étudiant (1 an) puis apprenti (2 ans)
+Tarifs donnés à titre indicatif et susceptibles d’être modifiés.
+L’EPF est un Établissement Supérieur Privé
+d’Intérêt Général reconnu par l’État, membre
+de la Fondation EPF reconnue d’utilité publique
+à but non lucratif.
+L’emploi du genre masculin vise à améliorer la compréhension du texte et n’a aucune intention de discrimination.
+Le masculin est employé tout au long de ce document de manière neutre.
+Imprimé sur du papier 100% recyclé issu de forêts gérées durablement. Fibre blanchie sans chlore.
+Informations pratiques
+
+---
+
+Page 44
+
+09/2025. Toutes les informations – dont les tarifs – sont non contractuelles et peuvent être soumises à tout moment à modifications de la part de l’EPF. Ne pas jeter sur la voie publique. Photos : AdobeStock, Patrice Lariven, C. Martinez, Delporte, next-Op/ W. Fernandes EPF, Romain ISSA. Design : Priska Vigo
+FONDATION RECONNUE D’UTILITÉ PUBLIQUE - ÉTABLISSEMENT D’ENSEIGNEMENT SUPÉRIEUR PRIVÉ D’INTÉRÊT GÉNÉRAL, RECONNU PAR L’ÉTAT ET HABILITÉ PAR LA CTI
+
+CAMPUS DE PARIS-CACHAN 55 avenue du Président Wilson, 94 230 Cachan. +33 (0)1 41 13 01 51
+
+CAMPUS DE TROYES 2 rue Fernand Sastre, 10 430 Rosières-près-Troyes. +33 (0)3 25 70 77 19
+
+CAMPUS DE MONTPELLIER 21 boulevard Berthelot, 34 000 Montpellier. +33 (0)4 99 65 41 81
+
+CAMPUS DE SAINT-NAZAIRE 5 esplanade Germaine Tillion, 44 600 Saint-Nazaire. +33 (0)2 30 79 06 00
+epf.fr
+
+---

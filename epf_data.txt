@@ -1,0 +1,147 @@
+# BASE DE CONNAISSANCES — EPF École d'Ingénieurs
+# Source : https://www.epf.fr
+
+## PRÉSENTATION GÉNÉRALE
+L'EPF est une grande école d'ingénieurs généraliste et polytechnique.
+Fondée en 1925, elle fête ses 100 ans en 2025.
+Elle forme des ingénieurs généralistes polyvalents avec une vision globale et transversale.
+L'EPF accueille plus de 2600 étudiants de 130 nationalités différentes.
+Elle compte 15 000 anciens élèves travaillant dans 160 pays.
+92,7% des diplômés ont un emploi 3 mois après leur remise de diplôme.
+35% des diplômés ingénieurs sont des femmes.
+L'EPF est engagée pour la parité et l'inclusion dans l'ingénierie.
+
+## CAMPUS
+L'EPF possède 4 campus en France :
+- Paris-Cachan : situé dans le bâtiment d'Alembert (anciennement ENS Paris-Saclay)
+- Troyes : situé sur un campus universitaire avec de nombreuses infrastructures
+- Montpellier : au cœur de la ville, ambiance familiale et de proximité
+- Saint-Nazaire : au cœur de la ville, en proximité immédiate du port et des entreprises industrielles
+
+## DIPLÔME D'INGÉNIEUR GÉNÉRALISTE (Bac+5)
+- Formation en 5 ans accessible depuis le bac jusqu'au bac+4
+- Disponible sur les 4 campus : Paris-Cachan, Troyes, Montpellier, Saint-Nazaire
+- 48 semaines de stages sur 5 ans (4 stages au total)
+- Minimum 24 semaines à l'étranger (un semestre minimum)
+- Formation en français et en anglais
+- Rythme : plein temps ou alternance (apprentissage en 4e et 5e année via FISEA)
+- Salaire moyen annuel brut au 1er emploi : 43 065€
+- 75,7% des diplômés ont un contrat signé avant la diplomation
+
+### Structure de la formation :
+- Cycle Licence (3 ans) : tronc commun polytechnique, scientifique et humain
+- Cycle Master (2 ans) : spécialisation par majeure, en formation initiale ou alternance
+
+### Les 10 majeures disponibles :
+1. Aéronautique et Espace — Paris-Cachan
+2. Data and AI — Montpellier
+3. Énergie et environnement — Montpellier
+4. Digital Transformation and Supply Chain — Paris-Cachan
+5. Ingénierie en architecture durable — Troyes
+6. Systèmes Numériques Intelligents — Paris-Cachan
+7. e-santé et Biomécanique — Paris-Cachan
+8. Matériaux & structures durables — Paris-Cachan
+9. Design Industriel Durable — Troyes
+10. Industries Aéronautiques et Navales Responsables — Saint-Nazaire
+
+### Droits de scolarité (septembre 2026) :
+- Campus Cachan et Montpellier : 10 180€/an
+- Campus Troyes et Saint-Nazaire :
+  * 1ère année : 9 160€
+  * 2e et 3e année : 9 928€
+  * 4e et 5e année : 10 180€
+- En apprentissage (4e et 5e année) : pris en charge par l'entreprise
+
+### Admission au diplôme d'ingénieur généraliste :
+- Depuis la terminale : via Parcoursup + Concours Avenir
+- Depuis bac+1 : via Parcoursup + Concours Avenir (intégration en 1ère ou 2ème année)
+- Depuis bac+2 à bac+4 : via Concours Avenir+ (intégration en 2e, 3e ou 4e année)
+- Depuis classe prépa (MP, PC, PSI, PT) : via Concours Centrale Supélec ou Banque PT
+- Profil attendu : solide socle scientifique, bac général ou STI2D
+
+## PARCOURS PARITYLAB
+Nouvelle voie d'accès au diplôme d'ingénieur généraliste exclusivement réservée aux femmes.
+Sélection non compétitive en 3 étapes :
+1. Étude du dossier scolaire
+2. Épreuve de mise en situation collective
+3. Échange avec un membre de l'équipe EPF
+Un parcours de formation spécifique dédié aux femmes est mis en place, axé sur l'insertion professionnelle.
+
+## AUTRES FORMATIONS
+
+### Bachelors en ingénierie (Bac+3) :
+- Bachelor en Ingénierie Data Sciences et Management — Paris-Cachan
+- Bachelor en Ingénierie Énergétique et Environnementale
+- Programme BAC+3 en Systèmes, Réseaux & Cybersécurité
+
+### Diplômes d'ingénieur spécialisés (Bac+5) :
+- Diplôme d'ingénieur franco-allemand en Robotique, Production et Industrie du futur
+- Diplôme d'ingénieur par apprentissage Systèmes d'information
+
+### Mastère Spécialisé (Bac+6) :
+- Mastère Spécialisé Cybersécurité, Cyberdéfense et gestion de Crise cyber
+
+### Double diplômes :
+- Double diplôme en France
+- Double diplôme à l'international (Allemagne, États-Unis, Québec, Espagne, Belgique, Colombie, Irlande)
+  * MSc en Allemagne - Hochschule Karlsruhe
+  * MSc aux États-Unis - Georgia Institute of Technology
+  * Maîtrise au Québec - Université du Québec à Chicoutimi / Université de Sherbrooke
+  * Diplôme d'État d'Ingeniero Industrial en Espagne - Universidad del Pais Vasco
+  * Master en Ingénierie Architecturale en Belgique - Université de Liège
+  * Diplôme d'Ingénieur en Colombie - Universidad EIA
+  * MSc en Irlande - University College Dublin
+
+### DBA :
+- DBA en Management, Innovation et Nouvelles Technologies
+
+## INTERNATIONAL
+L'EPF accorde une importance primordiale à l'international.
+Deux langues vivantes obligatoires.
+Minimum un semestre à l'étranger pour tous les étudiants du cycle ingénieur.
+Étudiants de 130 nationalités différentes sur les campus.
+Programme FLE (Français Langue Étrangère) pour les étudiants internationaux.
+
+## ACCRÉDITATIONS ET LABELS
+- CTI (Commission des Titres d'Ingénieur)
+- EUR-ACE
+- EESPIG
+- Conférence des Grandes Écoles (CGE)
+- Qualiopi
+- Label "Bienvenue en France"
+- Concours Avenir
+
+## VIE ÉTUDIANTE
+- Vie associative active sur les campus
+- Stages et expériences professionnelles (48 semaines sur 5 ans)
+- Possibilité de devenir étudiant-entrepreneur
+- Coaching scolaire et tutorat entre étudiants
+- Suivi individuel par le responsable pédagogique
+- Plateformes numériques d'apprentissage
+
+## CONTACTS UTILES
+- Site web : https://www.epf.fr
+- Contact admissions 1ère année : Jessica DESHAYES — jessica.deshayes@epf.fr — 0141130167
+- Contact admissions parallèles : Sophie BRINGUEZ — sophie.bringuez@epf.fr — 0141130189
+- Page contact générale : https://www.epf.fr/contactez-nous
+
+## ÉVÉNEMENTS ET PORTES OUVERTES
+- Journées Portes Ouvertes (JPO) organisées sur les 4 campus
+- Journée ESSAI (immersion)
+- EPF LIVE! (événements en ligne)
+- Préparations au Concours Avenir
+- Salons et forums
+- Rendez-vous personnalisés
+
+## ENTREPRISES ET INSERTION
+- 92,7% d'emploi 3 mois après la diplomation
+- Salaire moyen 1er emploi : 43 065€ brut/an
+- Recrutement d'ingénieurs EPF possible pour les entreprises
+- Taxe d'apprentissage possible
+- Partenariats entreprises disponibles
+
+## RECHERCHE ET INNOVATION
+- Expertises dans plusieurs domaines technologiques
+- Plateformes technologiques disponibles
+- Partenariats académiques nationaux et internationaux
+- Publications scientifiques
